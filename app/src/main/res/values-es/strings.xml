@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Configuración</string>
+    <string name="location_default">Las coordenadas se determinarán automáticamente durante la calibración</string>
+    <string name="bearing_label">Dirección de la Qibla desde el Norte</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Distancia a la Kaaba: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Pulsa el botón de abajo para iniciar la calibración</string>
+    <string name="btn_walk_calibration">Calibración caminando</string>
+    <string name="btn_stop_calibration">Detener</string>
+    <string name="current_location_format">Coordenadas: %1$s</string>
+    <string name="location_unavailable">No se pudo determinar tu ubicación. Asegúrate de que los servicios de ubicación estén activados e inténtalo de nuevo</string>
+    <string name="locating_in_progress">Determinando tu ubicación actual...</string>
+    <string name="walk_instructions">Camina hacia adelante con pasos normales mientras sujetas el teléfono en su posición habitual</string>
+    <string name="gps_service_unavailable">El servicio de ubicación no está disponible actualmente en este dispositivo</string>
+    <string name="walk_failed">No se pudo determinar la dirección. Inténtalo de nuevo en un espacio abierto</string>
+    <string name="walk_success_with_diff">Dirección determinada. Diferencia respecto a la lectura anterior: %1$d grados. Puedes pulsar de nuevo para confirmar</string>
+    <string name="walk_success_first">Dirección determinada. Puedes pulsar el botón varias veces más mientras caminas para confirmar que la lectura es estable</string>
+    <string name="gps_disabled_title">Servicio de Ubicación Desactivado</string>
+    <string name="gps_disabled_message">El servicio de ubicación debe estar activado para usar esta función</string>
+    <string name="permission_denied_title">Se Requiere Permiso de Ubicación</string>
+    <string name="permission_denied_message">Se requiere permiso de ubicación para usar esta función. Puedes activarlo desde la configuración de la aplicación</string>
+    <string name="open_settings">Abrir Configuración</string>
+    <string name="cancel">Cancelar</string>
+    <string name="settings_menu_language">Idioma</string>
+    <string name="language_dialog_title">Elegir Idioma</string>
+    <string name="content_description_settings">Configuración</string>
+    <string name="compass_you_label">Tú</string>
+    <string name="compass_north">N</string>
+    <string name="compass_east">E</string>
+    <string name="compass_south">S</string>
+    <string name="compass_west">O</string>
+    <string name="hint_vehicle_calibration">¿Vas en tren o en coche? La calibración funciona con el vehículo en movimiento. La parte superior de la brújula indica entonces su dirección de avance.</string>
+    <string name="about_title">Acerca de</string>
+    <string name="about_summary">Un buscador de la Qibla ligero y totalmente sin conexión para teléfonos sin sensor de brújula.</string>
+    <string name="about_version_format">Versión %1$s</string>
+    <string name="about_developer_label">Desarrollador</string>
+    <string name="about_email_label">Correo electrónico</string>
+    <string name="about_source_code_label">Código fuente</string>
+    <string name="about_report_issue_label">Informar de un problema</string>
+    <string name="about_license_label">Licencia</string>
+    <string name="about_copied">Copiado al portapapeles</string>
+</resources>

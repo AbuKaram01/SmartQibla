@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Cilësimet</string>
+    <string name="location_default">Koordinatat do të përcaktohen automatikisht gjatë kalibrimit</string>
+    <string name="bearing_label">Drejtimi i Kibles nga Veriu</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Distanca deri te Qabja: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Shtypni butonin më poshtë për të nisur kalibrimin</string>
+    <string name="btn_walk_calibration">Kalibrim me Ecje</string>
+    <string name="btn_stop_calibration">Ndalo</string>
+    <string name="current_location_format">Koordinatat: %1$s</string>
+    <string name="location_unavailable">Nuk mundëm të përcaktojmë vendndodhjen tuaj, sigurohuni që shërbimi i vendndodhjes është aktiv dhe provoni përsëri</string>
+    <string name="locating_in_progress">Duke përcaktuar vendndodhjen tuaj aktuale...</string>
+    <string name="walk_instructions">Ju lutemi ecni përpara me hapa normalë duke mbajtur telefonin në pozicionin e tij normal</string>
+    <string name="gps_service_unavailable">Shërbimi i vendndodhjes aktualisht nuk është i disponueshëm në këtë pajisje</string>
+    <string name="walk_failed">Nuk mundëm të përcaktojmë drejtimin, provoni përsëri në një hapësirë të hapur</string>
+    <string name="walk_success_with_diff">Drejtimi u përcaktua. Ndryshimi nga leximi i mëparshëm: %1$d gradë. Mund të shtypni përsëri për të konfirmuar</string>
+    <string name="walk_success_first">Drejtimi u përcaktua. Mund ta shtypni butonin disa herë të tjera gjatë ecjes për të konfirmuar që leximi është i qëndrueshëm</string>
+    <string name="gps_disabled_title">Shërbimi i Vendndodhjes është i Çaktivizuar</string>
+    <string name="gps_disabled_message">Shërbimi i vendndodhjes duhet të aktivizohet për të përdorur këtë veçori</string>
+    <string name="permission_denied_title">Kërkohet Leje për Vendndodhjen</string>
+    <string name="permission_denied_message">Kërkohet leje për vendndodhjen për të përdorur këtë veçori. Mund ta aktivizoni nga cilësimet e aplikacionit</string>
+    <string name="open_settings">Hap Cilësimet</string>
+    <string name="cancel">Anulo</string>
+    <string name="settings_menu_language">Gjuha</string>
+    <string name="language_dialog_title">Zgjidhni Gjuhën</string>
+    <string name="content_description_settings">Cilësimet</string>
+    <string name="compass_you_label">Ju</string>
+    <string name="hint_vehicle_calibration">Jeni në tren apo në makinë? Kalibrimi funksionon kur mjeti është në lëvizje. Pjesa e sipërme e busullës tregon atëherë drejtimin e lëvizjes së tij.</string>
+    <string name="about_title">Rreth aplikacionit</string>
+    <string name="about_summary">Një gjetës i lehtë i Kibles që funksionon plotësisht pa internet, për telefonat pa sensor busulle.</string>
+    <string name="about_version_format">Versioni %1$s</string>
+    <string name="about_developer_label">Zhvilluesi</string>
+    <string name="about_email_label">Email</string>
+    <string name="about_source_code_label">Kodi burimor</string>
+    <string name="about_report_issue_label">Raporto një problem</string>
+    <string name="about_license_label">Licenca</string>
+    <string name="about_copied">U kopjua në clipboard</string>
+</resources>

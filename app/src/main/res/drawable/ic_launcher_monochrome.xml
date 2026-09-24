@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  Single-colour silhouette of the foreground, used for Android 13+ themed icons
+  (the system tints it using only the alpha channel). The band and door are cut-outs.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M23,54a31,31 0 1,0 62,0a31,31 0 1,0 -62,0z"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.7" />
+    <path
+        android:pathData="M82,54L78.6,54"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,82L54,78.6"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M26,54L29.4,54"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,26L54,30.6"
+        android:strokeColor="#000000"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M39.96,69.63L60.12,69.63L60.12,44.41L39.96,44.41zM40.32,49.82L59.76,49.82L59.76,54.19L40.32,54.19zM51.22,58.08h3.55a1.18,1.18 0 0 1 1.18,1.18v8.72a1.18,1.18 0 0 1 -1.18,1.18h-3.55a1.18,1.18 0 0 1 -1.18,-1.18v-8.72a1.18,1.18 0 0 1 1.18,-1.18z"
+        android:fillType="evenOdd"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M60.78,69.52L68.34,64.89L68.34,39.68L60.78,44.31zM60.92,49.62L68.2,45.17L68.2,49.54L60.92,54z"
+        android:fillType="evenOdd"
+        android:fillColor="#000000" />
+    <path
+        android:pathData="M40.13,43.71L47.7,39.09L67.87,39.09L60.3,43.71z"
+        android:fillColor="#000000" />
+</vector>

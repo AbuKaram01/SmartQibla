@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Параметрлер</string>
+    <string name="location_default">Калибрлеу кезінде координаттар автоматты түрде анықталады</string>
+    <string name="bearing_label">Солтүстіктен құбыла бағыты</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Қағбаға дейінгі қашықтық: %1$d км</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Калибрлеуді бастау үшін төмендегі түймені басыңыз</string>
+    <string name="btn_walk_calibration">Жүру арқылы калибрлеу</string>
+    <string name="btn_stop_calibration">Тоқтату</string>
+    <string name="current_location_format">Координаттар: %1$s</string>
+    <string name="location_unavailable">Орналасқан жеріңізді анықтау мүмкін болмады, орналасу қызметі қосулы екенін тексеріп, қайта көріңіз</string>
+    <string name="locating_in_progress">Қазіргі орналасқан жеріңіз анықталуда...</string>
+    <string name="walk_instructions">Телефонды қалыпты күйінде ұстап, қалыпты қадаммен алға жүріңіз</string>
+    <string name="gps_service_unavailable">Орналасу қызметі қазір бұл құрылғыда қолжетімсіз</string>
+    <string name="walk_failed">Бағытты анықтау мүмкін болмады, ашық жерде қайта көріңіз</string>
+    <string name="walk_success_with_diff">Бағыт анықталды. Алдыңғы көрсеткіштен айырмашылық: %1$d градус. Растау үшін қайта басуға болады</string>
+    <string name="walk_success_first">Бағыт анықталды. Көрсеткіштің тұрақты екенін растау үшін жүру кезінде түймені бірнеше рет тағы басуға болады</string>
+    <string name="gps_disabled_title">Орналасу Қызметі Өшірулі</string>
+    <string name="gps_disabled_message">Бұл мүмкіндікті пайдалану үшін орналасу қызметі қосылуы керек</string>
+    <string name="permission_denied_title">Орналасу Рұқсаты Қажет</string>
+    <string name="permission_denied_message">Бұл мүмкіндікті пайдалану үшін орналасу рұқсаты қажет. Оны қолданба параметрлерінен қосуға болады</string>
+    <string name="open_settings">Параметрлерді Ашу</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="settings_menu_language">Тіл</string>
+    <string name="language_dialog_title">Тілді Таңдаңыз</string>
+    <string name="content_description_settings">Параметрлер</string>
+    <string name="compass_you_label">Сіз</string>
+    <string name="hint_vehicle_calibration">Пойызда немесе көлікте келе жатырсыз ба? Калибрлеу көлік қозғалыста болғанда да жұмыс істейді. Бұл кезде компастың жоғарғы жағы оның қозғалыс бағытын көрсетеді.</string>
+    <string name="about_title">Қолданба туралы</string>
+    <string name="about_summary">Компас сенсоры жоқ телефондарға арналған жеңіл әрі толық офлайн құбыла анықтағыш.</string>
+    <string name="about_version_format">Нұсқа %1$s</string>
+    <string name="about_developer_label">Әзірлеуші</string>
+    <string name="about_email_label">Электрондық пошта</string>
+    <string name="about_source_code_label">Бастапқы код</string>
+    <string name="about_report_issue_label">Мәселе туралы хабарлау</string>
+    <string name="about_license_label">Лицензия</string>
+    <string name="about_copied">Буферге көшірілді</string>
+</resources>

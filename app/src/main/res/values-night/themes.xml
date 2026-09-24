@@ -1,0 +1,33 @@
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  Dark variant of the application theme; see values/themes.xml for the light one.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SmartQibla" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Light emerald on dark surfaces keeps the brand color legible. -->
+        <item name="colorPrimary">#7FD1AE</item>
+        <item name="colorOnPrimary">#00382A</item>
+        <item name="colorPrimaryContainer">#005139</item>
+        <item name="colorOnPrimaryContainer">#9DF2CE</item>
+        <item name="colorSecondary">#E3C25A</item>
+        <item name="colorOnSecondary">#3B2F00</item>
+        <item name="colorSecondaryContainer">#564500</item>
+        <item name="colorOnSecondaryContainer">#FFE08A</item>
+        <!-- Deep green-black surfaces instead of neutral grey. -->
+        <item name="android:colorBackground">#0E1512</item>
+        <item name="colorOnBackground">#DFE4DE</item>
+        <item name="colorSurface">#0E1512</item>
+        <item name="colorOnSurface">#DFE4DE</item>
+        <item name="colorSurfaceVariant">#3F4943</item>
+        <item name="colorOnSurfaceVariant">#BFC9C2</item>
+        <item name="colorOutline">#89938D</item>
+        <item name="colorOutlineVariant">#3F4943</item>
+        <item name="colorSurfaceContainerLowest">#09100D</item>
+        <item name="colorSurfaceContainerLow">#161D1A</item>
+        <item name="colorSurfaceContainer">#1A211E</item>
+        <item name="colorSurfaceContainerHigh">#252B28</item>
+        <item name="colorSurfaceContainerHighest">#303633</item>
+    </style>
+</resources>

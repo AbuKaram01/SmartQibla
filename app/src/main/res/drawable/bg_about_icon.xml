@@ -1,0 +1,11 @@
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  Rounded outline for the icon on the About sheet. The icon covers the fill completely;
+  the shape exists so clipToOutline can round the icon's corners.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="18dp" />
+    <solid android:color="@color/compass_emerald_deep" />
+</shape>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">设置</string>
+    <string name="location_default">校准期间将自动确定坐标</string>
+    <string name="bearing_label">从正北方向的朝拜方向</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">到克尔白的距离：%1$d 公里</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">请点击下方按钮开始校准</string>
+    <string name="btn_walk_calibration">步行校准</string>
+    <string name="btn_stop_calibration">停止</string>
+    <string name="current_location_format">坐标：%1$s</string>
+    <string name="location_unavailable">无法确定您的位置，请确保已开启定位服务后重试</string>
+    <string name="locating_in_progress">正在确定您的当前位置...</string>
+    <string name="walk_instructions">请以正常姿势握持手机，正常步伐向前走</string>
+    <string name="gps_service_unavailable">此设备当前无法使用定位服务</string>
+    <string name="walk_failed">无法确定方向，请在空旷处重试</string>
+    <string name="walk_success_with_diff">方向已确定。与上次读数的差异：%1$d 度。您可以再次按下以确认</string>
+    <string name="walk_success_first">方向已确定。您可以在行走时再按几次按钮，以确认读数是否稳定</string>
+    <string name="gps_disabled_title">定位服务已关闭</string>
+    <string name="gps_disabled_message">使用此功能需要开启定位服务</string>
+    <string name="permission_denied_title">需要位置权限</string>
+    <string name="permission_denied_message">使用此功能需要位置权限，您可以在应用设置中开启</string>
+    <string name="open_settings">打开设置</string>
+    <string name="cancel">取消</string>
+    <string name="settings_menu_language">语言</string>
+    <string name="language_dialog_title">选择语言</string>
+    <string name="content_description_settings">设置</string>
+    <string name="compass_you_label">你</string>
+    <string name="compass_north">北</string>
+    <string name="compass_east">东</string>
+    <string name="compass_south">南</string>
+    <string name="compass_west">西</string>
+    <string name="hint_vehicle_calibration">正在乘坐火车或汽车？车辆行驶时同样可以校准。此时指南针的顶部代表车辆的行进方向。</string>
+    <string name="about_title">关于</string>
+    <string name="about_summary">一款轻量级、完全离线的朝拜方向（Qibla）查找应用，适用于没有指南针传感器的手机。</string>
+    <string name="about_version_format">版本 %1$s</string>
+    <string name="about_developer_label">开发者</string>
+    <string name="about_email_label">电子邮件</string>
+    <string name="about_source_code_label">源代码</string>
+    <string name="about_report_issue_label">报告问题</string>
+    <string name="about_license_label">许可证</string>
+    <string name="about_copied">已复制到剪贴板</string>
+</resources>

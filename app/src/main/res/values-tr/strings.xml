@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Ayarlar</string>
+    <string name="location_default">Koordinatlar kalibrasyon sırasında otomatik olarak belirlenecektir</string>
+    <string name="bearing_label">Kuzeyden kıble yönü</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Kâbe\'ye uzaklık: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Kalibrasyonu başlatmak için aşağıdaki düğmeye basın</string>
+    <string name="btn_walk_calibration">Yürüyerek Kalibrasyon</string>
+    <string name="btn_stop_calibration">Durdur</string>
+    <string name="current_location_format">Koordinatlar: %1$s</string>
+    <string name="location_unavailable">Konumunuz belirlenemedi, lütfen konum hizmetinin etkin olduğundan emin olup tekrar deneyin</string>
+    <string name="locating_in_progress">Mevcut konumunuz belirleniyor...</string>
+    <string name="walk_instructions">Lütfen telefonu normal konumunda tutarak doğal adımlarla ileri yürüyün</string>
+    <string name="gps_service_unavailable">Konum hizmeti bu cihazda şu anda kullanılamıyor</string>
+    <string name="walk_failed">Yön belirlenemedi, lütfen açık bir alanda tekrar deneyin</string>
+    <string name="walk_success_with_diff">Yön belirlendi. Önceki okumadan fark: %1$d derece. Onaylamak için tekrar basabilirsiniz</string>
+    <string name="walk_success_first">Yön belirlendi. Okumanın kararlı olduğunu doğrulamak için yürürken düğmeye birkaç kez daha basabilirsiniz</string>
+    <string name="gps_disabled_title">Konum Hizmeti Kapalı</string>
+    <string name="gps_disabled_message">Bu özelliği kullanmak için konum hizmeti etkinleştirilmelidir</string>
+    <string name="permission_denied_title">Konum İzni Gerekli</string>
+    <string name="permission_denied_message">Bu özelliği kullanmak için konum izni gereklidir. Uygulama ayarlarından etkinleştirebilirsiniz</string>
+    <string name="open_settings">Ayarları Aç</string>
+    <string name="cancel">İptal</string>
+    <string name="settings_menu_language">Dil</string>
+    <string name="language_dialog_title">Dil Seçin</string>
+    <string name="content_description_settings">Ayarlar</string>
+    <string name="compass_you_label">Siz</string>
+    <string name="compass_north">K</string>
+    <string name="compass_east">D</string>
+    <string name="compass_south">G</string>
+    <string name="compass_west">B</string>
+    <string name="hint_vehicle_calibration">Trende veya arabada mısınız? Kalibrasyon araç hareket halindeyken de çalışır. Pusulanın üst kısmı bu durumda aracın gidiş yönünü gösterir.</string>
+    <string name="about_title">Hakkında</string>
+    <string name="about_summary">Pusula sensörü olmayan telefonlar için hafif ve tamamen çevrimdışı çalışan bir kıble bulucu.</string>
+    <string name="about_version_format">Sürüm %1$s</string>
+    <string name="about_developer_label">Geliştirici</string>
+    <string name="about_email_label">E-posta</string>
+    <string name="about_source_code_label">Kaynak kodu</string>
+    <string name="about_report_issue_label">Sorun bildir</string>
+    <string name="about_license_label">Lisans</string>
+    <string name="about_copied">Panoya kopyalandı</string>
+</resources>

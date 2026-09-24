@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Saitunan</string>
+    <string name="location_default">Za a tantance ma\'aunin wuri ta atomatik yayin daidaitawa</string>
+    <string name="bearing_label">Alkiblar daga Arewa</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Nisa zuwa Ka\'aba: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Latsa maɓallin da ke ƙasa don fara daidaitawa</string>
+    <string name="btn_walk_calibration">Daidaitawa ta Tafiya</string>
+    <string name="btn_stop_calibration">Tsaya</string>
+    <string name="current_location_format">Ma\'aunin wuri: %1$s</string>
+    <string name="location_unavailable">An kasa tantance wurin da kake, da fatan za a tabbatar an kunna sabis na wuri sannan a sake gwadawa</string>
+    <string name="locating_in_progress">Ana tantance wurin da kake yanzu...</string>
+    <string name="walk_instructions">Da fatan za a yi tafiya gaba da matakai na al\'ada tare da riƙe wayar yadda take al\'ada</string>
+    <string name="gps_service_unavailable">Sabis na wuri baya samuwa a wannan na\'urar a yanzu</string>
+    <string name="walk_failed">An kasa tantance alkibla, da fatan za a sake gwadawa a wuri buɗaɗɗe</string>
+    <string name="walk_success_with_diff">An tantance alkibla. Bambanci daga karatun da ya gabata: digiri %1$d. Kana iya sake latsawa don tabbatarwa</string>
+    <string name="walk_success_first">An tantance alkibla. Kana iya sake latsa maɓallin sau da yawa yayin tafiya don tabbatar da cewa karatun ba ya canzawa</string>
+    <string name="gps_disabled_title">An Kashe Sabis na Wuri</string>
+    <string name="gps_disabled_message">Dole a kunna sabis na wuri don amfani da wannan fasalin</string>
+    <string name="permission_denied_title">Ana Bukatar Izinin Wuri</string>
+    <string name="permission_denied_message">Ana bukatar izinin wuri don amfani da wannan fasalin. Kana iya kunna shi daga saitunan manhajar</string>
+    <string name="open_settings">Bude Saitunan</string>
+    <string name="cancel">Soke</string>
+    <string name="settings_menu_language">Harshe</string>
+    <string name="language_dialog_title">Zaɓi Harshe</string>
+    <string name="content_description_settings">Saitunan</string>
+    <string name="compass_you_label">Kai</string>
+    <string name="hint_vehicle_calibration">Kana cikin jirgin ƙasa ko mota? Daidaitawa yana aiki yayin da abin hawa ke tafiya. Saman kamfas ɗin zai nuna alkiblar tafiyarsa.</string>
+    <string name="about_title">Game da Manhaja</string>
+    <string name="about_summary">Mai gano alkibla mai sauƙi, wanda ke aiki gaba ɗaya ba tare da intanet ba, ga wayoyin da ba su da na\'urar kamfas.</string>
+    <string name="about_version_format">Sigar %1$s</string>
+    <string name="about_developer_label">Mai haɓakawa</string>
+    <string name="about_email_label">Imel</string>
+    <string name="about_source_code_label">Lambar tushe</string>
+    <string name="about_report_issue_label">Bayar da rahoton matsala</string>
+    <string name="about_license_label">Lasisi</string>
+    <string name="about_copied">An kwafa</string>
+</resources>

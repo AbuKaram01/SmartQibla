@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Dejinta</string>
+    <string name="location_default">Isku-duwayaasha ayaa si toos ah loo go\'aamin doonaa marka la hagaajinayo</string>
+    <string name="bearing_label">Jihada Qiblada oo laga bilaabo Waqooyi</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Masaafada Kacbada: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Riix badhanka hoose si aad u bilowdo hagaajinta</string>
+    <string name="btn_walk_calibration">Hagaajinta Lugaynta</string>
+    <string name="btn_stop_calibration">Jooji</string>
+    <string name="current_location_format">Isku-duwayaasha: %1$s</string>
+    <string name="location_unavailable">Waa lawaayay in la go\'aamiyo goobtaada, fadlan hubi in adeegga goobta la furay ka dibna isku day mar kale</string>
+    <string name="locating_in_progress">Waa la go\'aaminayaa goobtaada hadda...</string>
+    <string name="walk_instructions">Fadlan hore u soco tallaabooyin caadi ah adigoo taleefanka si caadi ah u haysta</string>
+    <string name="gps_service_unavailable">Adeegga goobta hadda kama shaqeeyo qalabkan</string>
+    <string name="walk_failed">Waa lawaayay in la go\'aamiyo jihada, fadlan isku day mar kale meel furan</string>
+    <string name="walk_success_with_diff">Jihadu waa la go\'aamiyay. Farqiga akhriska hore: %1$d darajo. Waad soo riixi kartaa mar kale si aad u xaqiijiso</string>
+    <string name="walk_success_first">Jihadu waa la go\'aamiyay. Waxaad badhanka mar kale riixi kartaa marar kale intaad soconayso si aad u xaqiijiso in akhriska degan yahay</string>
+    <string name="gps_disabled_title">Adeegga Goobta waa Damban</string>
+    <string name="gps_disabled_message">Adeegga goobta waa in la furaa si loo isticmaalo sifadan</string>
+    <string name="permission_denied_title">Ogolaanshaha Goobta ayaa Loo Baahan Yahay</string>
+    <string name="permission_denied_message">Ogolaanshaha goobta ayaa loo baahan yahay si loo isticmaalo sifadan. Waxaad ka furi kartaa dejinta app-ka</string>
+    <string name="open_settings">Fur Dejinta</string>
+    <string name="cancel">Jooji</string>
+    <string name="settings_menu_language">Luqadda</string>
+    <string name="language_dialog_title">Dooro Luqadda</string>
+    <string name="content_description_settings">Dejinta</string>
+    <string name="compass_you_label">Adiga</string>
+    <string name="hint_vehicle_calibration">Tareen ama baabuur ma saaran tahay? Hagaajintu waxay shaqaysaa marka gaarigu socdo. Dusha sare ee kombaska waxay markaas muujisaa jihada uu u socdo.</string>
+    <string name="about_title">Ku saabsan</string>
+    <string name="about_summary">Raadiye qiblada ah oo fudud, gebi ahaanba aan internet u baahnayn, ee loogu talagalay taleefannada aan lahayn dareemaha kompaska.</string>
+    <string name="about_version_format">Nooca %1$s</string>
+    <string name="about_developer_label">Horumariye</string>
+    <string name="about_email_label">Iimayl</string>
+    <string name="about_source_code_label">Koodhka isha</string>
+    <string name="about_report_issue_label">Soo sheeg dhibaato</string>
+    <string name="about_license_label">Shatiga</string>
+    <string name="about_copied">Waa la koobiyeeyay</string>
+</resources>

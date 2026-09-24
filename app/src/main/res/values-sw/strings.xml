@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Mipangilio</string>
+    <string name="location_default">Kuratibu zitabainishwa kiotomatiki wakati wa urekebishaji</string>
+    <string name="bearing_label">Mwelekeo wa Kibla kutoka Kaskazini</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Umbali hadi Kaaba: kilomita %1$d</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Bonyeza kitufe kilicho hapa chini ili kuanza urekebishaji</string>
+    <string name="btn_walk_calibration">Urekebishaji kwa Kutembea</string>
+    <string name="btn_stop_calibration">Simamisha</string>
+    <string name="current_location_format">Kuratibu: %1$s</string>
+    <string name="location_unavailable">Imeshindwa kubaini mahali ulipo, tafadhali hakikisha huduma ya mahali imewashwa kisha ujaribu tena</string>
+    <string name="locating_in_progress">Inabainisha mahali ulipo sasa...</string>
+    <string name="walk_instructions">Tafadhali tembea mbele kwa hatua za kawaida ukiwa umeshika simu katika hali yake ya kawaida</string>
+    <string name="gps_service_unavailable">Huduma ya mahali haipatikani kwenye kifaa hiki kwa sasa</string>
+    <string name="walk_failed">Imeshindwa kubaini mwelekeo, tafadhali jaribu tena mahali palipo wazi</string>
+    <string name="walk_success_with_diff">Mwelekeo umebainishwa. Tofauti na usomaji uliopita: nyuzi %1$d. Unaweza kubonyeza tena ili kuthibitisha</string>
+    <string name="walk_success_first">Mwelekeo umebainishwa. Unaweza kubonyeza kitufe tena mara kadhaa wakati wa kutembea ili kuthibitisha kuwa usomaji ni thabiti</string>
+    <string name="gps_disabled_title">Huduma ya Mahali Imezimwa</string>
+    <string name="gps_disabled_message">Huduma ya mahali lazima iwashwe ili kutumia kipengele hiki</string>
+    <string name="permission_denied_title">Ruhusa ya Mahali Inahitajika</string>
+    <string name="permission_denied_message">Ruhusa ya mahali inahitajika ili kutumia kipengele hiki. Unaweza kuiwasha kutoka mipangilio ya programu</string>
+    <string name="open_settings">Fungua Mipangilio</string>
+    <string name="cancel">Ghairi</string>
+    <string name="settings_menu_language">Lugha</string>
+    <string name="language_dialog_title">Chagua Lugha</string>
+    <string name="content_description_settings">Mipangilio</string>
+    <string name="compass_you_label">Wewe</string>
+    <string name="hint_vehicle_calibration">Uko kwenye treni au gari? Urekebishaji hufanya kazi chombo kikiwa kinasonga. Sehemu ya juu ya dira basi inaonyesha mwelekeo wake wa safari.</string>
+    <string name="about_title">Kuhusu</string>
+    <string name="about_summary">Kitafuta Kibla chepesi kinachofanya kazi bila intaneti kabisa, kwa simu zisizo na kihisi cha dira.</string>
+    <string name="about_version_format">Toleo %1$s</string>
+    <string name="about_developer_label">Msanidi</string>
+    <string name="about_email_label">Barua pepe</string>
+    <string name="about_source_code_label">Msimbo chanzi</string>
+    <string name="about_report_issue_label">Ripoti tatizo</string>
+    <string name="about_license_label">Leseni</string>
+    <string name="about_copied">Imenakiliwa kwenye ubao wa kunakili</string>
+</resources>

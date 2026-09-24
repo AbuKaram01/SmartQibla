@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="location_default">مختصات به‌طور خودکار هنگام کالیبراسیون مشخص می‌شود</string>
+    <string name="bearing_label">جهت قبله از شمال</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">فاصله تا کعبه: %1$d کیلومتر</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">برای شروع کالیبراسیون، دکمه زیر را فشار دهید</string>
+    <string name="btn_walk_calibration">کالیبراسیون با راه رفتن</string>
+    <string name="btn_stop_calibration">توقف</string>
+    <string name="current_location_format">مختصات: %1$s</string>
+    <string name="location_unavailable">تعیین موقعیت مکانی ممکن نشد، لطفاً از فعال بودن سرویس موقعیت مکانی اطمینان حاصل کرده و دوباره تلاش کنید</string>
+    <string name="locating_in_progress">در حال تعیین موقعیت مکانی فعلی شما...</string>
+    <string name="walk_instructions">لطفاً با گام‌های طبیعی به جلو راه بروید و گوشی را در حالت عادی خود نگه دارید</string>
+    <string name="gps_service_unavailable">سرویس موقعیت مکانی در حال حاضر روی این دستگاه در دسترس نیست</string>
+    <string name="walk_failed">تعیین جهت ممکن نشد، لطفاً در فضای باز دوباره تلاش کنید</string>
+    <string name="walk_success_with_diff">جهت مشخص شد. اختلاف با قرائت قبلی: %1$d درجه. می‌توانید دوباره فشار دهید تا مطمئن شوید</string>
+    <string name="walk_success_first">جهت مشخص شد. می‌توانید چند بار دیگر دکمه را هنگام راه رفتن فشار دهید تا از ثابت بودن نتیجه مطمئن شوید</string>
+    <string name="gps_disabled_title">سرویس موقعیت مکانی غیرفعال است</string>
+    <string name="gps_disabled_message">برای استفاده از این ویژگی باید سرویس موقعیت مکانی را فعال کنید</string>
+    <string name="permission_denied_title">دسترسی به موقعیت مکانی لازم است</string>
+    <string name="permission_denied_message">برای استفاده از این ویژگی باید دسترسی موقعیت مکانی را اعطا کنید. می‌توانید آن را از تنظیمات برنامه فعال کنید</string>
+    <string name="open_settings">باز کردن تنظیمات</string>
+    <string name="cancel">لغو</string>
+    <string name="settings_menu_language">زبان</string>
+    <string name="language_dialog_title">زبان را انتخاب کنید</string>
+    <string name="content_description_settings">تنظیمات</string>
+    <string name="compass_you_label">شما</string>
+    <string name="hint_vehicle_calibration">در قطار یا ماشین هستید؟ کالیبراسیون هنگام حرکت وسیله نقلیه هم کار می‌کند. در این حالت، بالای قطب‌نما جهت حرکت وسیله را نشان می‌دهد.</string>
+    <string name="about_title">درباره برنامه</string>
+    <string name="about_summary">یک قبله‌یاب سبک و کاملاً آفلاین برای گوشی‌های بدون حسگر قطب‌نما.</string>
+    <string name="about_version_format">نسخه %1$s</string>
+    <string name="about_developer_label">توسعه‌دهنده</string>
+    <string name="about_email_label">ایمیل</string>
+    <string name="about_source_code_label">کد منبع</string>
+    <string name="about_report_issue_label">گزارش مشکل</string>
+    <string name="about_license_label">مجوز</string>
+    <string name="about_copied">در کلیپ‌بورد کپی شد</string>
+</resources>

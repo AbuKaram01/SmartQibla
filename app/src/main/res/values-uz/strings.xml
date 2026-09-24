@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Sozlamalar</string>
+    <string name="location_default">Kalibrlash vaqtida koordinatalar avtomatik aniqlanadi</string>
+    <string name="bearing_label">Shimoldan qibla yo\'nalishi</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Ka\'baga masofa: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Kalibrlashni boshlash uchun quyidagi tugmani bosing</string>
+    <string name="btn_walk_calibration">Yurish orqali kalibrlash</string>
+    <string name="btn_stop_calibration">To\'xtatish</string>
+    <string name="current_location_format">Koordinatalar: %1$s</string>
+    <string name="location_unavailable">Joylashuvingizni aniqlab bo\'lmadi, joylashuv xizmati yoqilganiga ishonch hosil qilib qayta urinib ko\'ring</string>
+    <string name="locating_in_progress">Hozirgi joylashuvingiz aniqlanmoqda...</string>
+    <string name="walk_instructions">Telefonni odatdagi holatda ushlab, tabiiy qadamlar bilan oldinga yuring</string>
+    <string name="gps_service_unavailable">Joylashuv xizmati hozircha ushbu qurilmada mavjud emas</string>
+    <string name="walk_failed">Yo\'nalishni aniqlab bo\'lmadi, ochiq joyda qayta urinib ko\'ring</string>
+    <string name="walk_success_with_diff">Yo\'nalish aniqlandi. Oldingi o\'qishdan farq: %1$d daraja. Tasdiqlash uchun yana bosishingiz mumkin</string>
+    <string name="walk_success_first">Yo\'nalish aniqlandi. O\'qish barqarorligini tasdiqlash uchun yurish davomida tugmani yana bir necha marta bosishingiz mumkin</string>
+    <string name="gps_disabled_title">Joylashuv Xizmati O\'chirilgan</string>
+    <string name="gps_disabled_message">Ushbu funksiyadan foydalanish uchun joylashuv xizmati yoqilishi kerak</string>
+    <string name="permission_denied_title">Joylashuv Ruxsati Talab Qilinadi</string>
+    <string name="permission_denied_message">Ushbu funksiyadan foydalanish uchun joylashuv ruxsati talab qilinadi. Uni ilova sozlamalaridan yoqishingiz mumkin</string>
+    <string name="open_settings">Sozlamalarni Ochish</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="settings_menu_language">Til</string>
+    <string name="language_dialog_title">Tilni Tanlang</string>
+    <string name="content_description_settings">Sozlamalar</string>
+    <string name="compass_you_label">Siz</string>
+    <string name="hint_vehicle_calibration">Poyezdda yoki mashinadamisiz? Kalibrlash transport harakatlanayotganda ham ishlaydi. Bunda kompasning yuqori qismi uning harakat yo\'nalishini ko\'rsatadi.</string>
+    <string name="about_title">Ilova haqida</string>
+    <string name="about_summary">Kompas sensori yo\'q telefonlar uchun yengil va to\'liq oflayn qibla aniqlagich.</string>
+    <string name="about_version_format">Versiya %1$s</string>
+    <string name="about_developer_label">Dasturchi</string>
+    <string name="about_email_label">Elektron pochta</string>
+    <string name="about_source_code_label">Manba kodi</string>
+    <string name="about_report_issue_label">Muammo haqida xabar berish</string>
+    <string name="about_license_label">Litsenziya</string>
+    <string name="about_copied">Buferga nusxalandi</string>
+</resources>

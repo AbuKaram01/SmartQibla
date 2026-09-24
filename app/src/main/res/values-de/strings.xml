@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Einstellungen</string>
+    <string name="location_default">Koordinaten werden während der Kalibrierung automatisch bestimmt</string>
+    <string name="bearing_label">Qibla-Richtung von Norden</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Entfernung zur Kaaba: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Drücken Sie die Taste unten, um die Kalibrierung zu starten</string>
+    <string name="btn_walk_calibration">Kalibrierung durch Gehen</string>
+    <string name="btn_stop_calibration">Stopp</string>
+    <string name="current_location_format">Koordinaten: %1$s</string>
+    <string name="location_unavailable">Standort konnte nicht ermittelt werden. Bitte stellen Sie sicher, dass der Standortdienst aktiviert ist, und versuchen Sie es erneut</string>
+    <string name="locating_in_progress">Aktueller Standort wird ermittelt...</string>
+    <string name="walk_instructions">Bitte gehen Sie mit normalen Schritten geradeaus, während Sie das Telefon in seiner normalen Position halten</string>
+    <string name="gps_service_unavailable">Der Standortdienst ist auf diesem Gerät derzeit nicht verfügbar</string>
+    <string name="walk_failed">Richtung konnte nicht bestimmt werden, bitte versuchen Sie es an einem offenen Ort erneut</string>
+    <string name="walk_success_with_diff">Richtung bestimmt. Unterschied zur vorherigen Messung: %1$d Grad. Sie können erneut drücken, um zu bestätigen</string>
+    <string name="walk_success_first">Richtung bestimmt. Sie können die Taste beim Gehen noch einige Male drücken, um zu bestätigen, dass die Messung stabil ist</string>
+    <string name="gps_disabled_title">Standortdienst Deaktiviert</string>
+    <string name="gps_disabled_message">Der Standortdienst muss aktiviert sein, um diese Funktion zu nutzen</string>
+    <string name="permission_denied_title">Standortberechtigung Erforderlich</string>
+    <string name="permission_denied_message">Für diese Funktion ist eine Standortberechtigung erforderlich. Sie können sie in den App-Einstellungen aktivieren</string>
+    <string name="open_settings">Einstellungen Öffnen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="settings_menu_language">Sprache</string>
+    <string name="language_dialog_title">Sprache Wählen</string>
+    <string name="content_description_settings">Einstellungen</string>
+    <string name="compass_you_label">Du</string>
+    <string name="compass_north">N</string>
+    <string name="compass_east">O</string>
+    <string name="compass_south">S</string>
+    <string name="compass_west">W</string>
+    <string name="hint_vehicle_calibration">Im Zug oder im Auto? Die Kalibrierung funktioniert auch während der Fahrt. Die Oberseite des Kompasses zeigt dann die Fahrtrichtung.</string>
+    <string name="about_title">Über die App</string>
+    <string name="about_summary">Ein leichter, vollständig offline arbeitender Qibla-Finder für Smartphones ohne Kompasssensor.</string>
+    <string name="about_version_format">Version %1$s</string>
+    <string name="about_developer_label">Entwickler</string>
+    <string name="about_email_label">E-Mail</string>
+    <string name="about_source_code_label">Quellcode</string>
+    <string name="about_report_issue_label">Problem melden</string>
+    <string name="about_license_label">Lizenz</string>
+    <string name="about_copied">In die Zwischenablage kopiert</string>
+</resources>

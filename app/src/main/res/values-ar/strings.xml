@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="location_default">سيتم تحديد الإحداثيات تلقائيًا عند المعايرة</string>
+    <string name="bearing_label">اتجاه القبلة من الشمال</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">المسافة إلى الكعبة: %1$d كم</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">اضغط على الزر أدناه لبدء المعايرة</string>
+    <string name="btn_walk_calibration">المعايرة بالمشي</string>
+    <string name="btn_stop_calibration">إيقاف</string>
+    <string name="current_location_format">الإحداثيات: %1$s</string>
+    <string name="location_unavailable">تعذر تحديد الموقع، يرجى التأكد من تفعيل خدمة الموقع والمحاولة مرة أخرى</string>
+    <string name="locating_in_progress">جارٍ تحديد موقعك الحالي...</string>
+    <string name="walk_instructions">يرجى السير للأمام بخطوات طبيعية مع إمساك الهاتف بوضعه الطبيعي</string>
+    <string name="gps_service_unavailable">خدمة تحديد الموقع غير متاحة على هذا الجهاز حاليًا</string>
+    <string name="walk_failed">تعذر تحديد الاتجاه، يرجى المحاولة في مكان مفتوح والسير مرة أخرى</string>
+    <string name="walk_success_with_diff">تم تحديد الاتجاه. الفرق عن القراءة السابقة: %1$d درجة. يمكنك الضغط مرة أخرى للتأكيد</string>
+    <string name="walk_success_first">تم تحديد الاتجاه. يمكنك الضغط على الزر عدة مرات أثناء السير للتأكد من ثبات القراءة</string>
+    <string name="gps_disabled_title">خدمة الموقع غير مفعّلة</string>
+    <string name="gps_disabled_message">يجب تفعيل خدمة الموقع لاستخدام هذه الميزة</string>
+    <string name="permission_denied_title">إذن الموقع مطلوب</string>
+    <string name="permission_denied_message">يجب منح إذن الموقع لاستخدام هذه الميزة. يمكنك تفعيله من إعدادات التطبيق</string>
+    <string name="open_settings">فتح الإعدادات</string>
+    <string name="cancel">إلغاء</string>
+    <string name="settings_menu_language">اللغة</string>
+    <string name="language_dialog_title">اختر اللغة</string>
+    <string name="content_description_settings">الإعدادات</string>
+    <string name="compass_you_label">أنت</string>
+    <string name="compass_north">ش</string>
+    <string name="compass_east">ق</string>
+    <string name="compass_south">ج</string>
+    <string name="compass_west">غ</string>
+    <string name="hint_vehicle_calibration">في قطار أو سيارة؟ تعمل المعايرة أثناء حركة المركبة، ويصبح أعلى البوصلة هو اتجاه سيرها.</string>
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_summary">تطبيق خفيف لتحديد القبلة يعمل دون إنترنت، مخصص للهواتف التي لا تحتوي على مستشعر بوصلة.</string>
+    <string name="about_version_format">الإصدار %1$s</string>
+    <string name="about_developer_label">المطوّر</string>
+    <string name="about_email_label">البريد الإلكتروني</string>
+    <string name="about_source_code_label">الشيفرة المصدرية</string>
+    <string name="about_report_issue_label">الإبلاغ عن مشكلة</string>
+    <string name="about_license_label">الترخيص</string>
+    <string name="about_copied">تم النسخ إلى الحافظة</string>
+</resources>

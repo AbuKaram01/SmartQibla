@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Tetapan</string>
+    <string name="location_default">Koordinat akan ditentukan secara automatik semasa penentukuran</string>
+    <string name="bearing_label">Arah kiblat dari Utara</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Jarak ke Kaabah: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Tekan butang di bawah untuk memulakan penentukuran</string>
+    <string name="btn_walk_calibration">Penentukuran Berjalan</string>
+    <string name="btn_stop_calibration">Berhenti</string>
+    <string name="current_location_format">Koordinat: %1$s</string>
+    <string name="location_unavailable">Tidak dapat menentukan lokasi anda. Sila pastikan perkhidmatan lokasi diaktifkan dan cuba lagi</string>
+    <string name="locating_in_progress">Sedang menentukan lokasi anda sekarang...</string>
+    <string name="walk_instructions">Sila berjalan ke hadapan dengan langkah biasa sambil memegang telefon dalam kedudukan normal</string>
+    <string name="gps_service_unavailable">Perkhidmatan lokasi tidak tersedia pada peranti ini buat masa ini</string>
+    <string name="walk_failed">Tidak dapat menentukan arah. Sila cuba lagi di kawasan terbuka</string>
+    <string name="walk_success_with_diff">Arah telah ditentukan. Perbezaan daripada bacaan sebelumnya: %1$d darjah. Anda boleh tekan sekali lagi untuk mengesahkan</string>
+    <string name="walk_success_first">Arah telah ditentukan. Anda boleh tekan butang beberapa kali lagi semasa berjalan untuk memastikan bacaan stabil</string>
+    <string name="gps_disabled_title">Perkhidmatan Lokasi Dilumpuhkan</string>
+    <string name="gps_disabled_message">Perkhidmatan lokasi mesti diaktifkan untuk menggunakan ciri ini</string>
+    <string name="permission_denied_title">Kebenaran Lokasi Diperlukan</string>
+    <string name="permission_denied_message">Kebenaran lokasi diperlukan untuk menggunakan ciri ini. Anda boleh mengaktifkannya daripada tetapan aplikasi</string>
+    <string name="open_settings">Buka Tetapan</string>
+    <string name="cancel">Batal</string>
+    <string name="settings_menu_language">Bahasa</string>
+    <string name="language_dialog_title">Pilih Bahasa</string>
+    <string name="content_description_settings">Tetapan</string>
+    <string name="compass_you_label">Anda</string>
+    <string name="compass_north">U</string>
+    <string name="compass_east">T</string>
+    <string name="compass_south">S</string>
+    <string name="compass_west">B</string>
+    <string name="hint_vehicle_calibration">Dalam kereta api atau kereta? Penentukuran turut berfungsi semasa kenderaan bergerak. Bahagian atas kompas kemudian menunjukkan arah perjalanannya.</string>
+    <string name="about_title">Tentang</string>
+    <string name="about_summary">Penentu kiblat yang ringan dan sepenuhnya luar talian untuk telefon tanpa sensor kompas.</string>
+    <string name="about_version_format">Versi %1$s</string>
+    <string name="about_developer_label">Pembangun</string>
+    <string name="about_email_label">E-mel</string>
+    <string name="about_source_code_label">Kod sumber</string>
+    <string name="about_report_issue_label">Laporkan masalah</string>
+    <string name="about_license_label">Lesen</string>
+    <string name="about_copied">Disalin ke papan keratan</string>
+</resources>

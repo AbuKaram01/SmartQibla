@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Postavke</string>
+    <string name="location_default">Koordinate će biti automatski određene tokom kalibracije</string>
+    <string name="bearing_label">Smjer kible od sjevera</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Udaljenost do Kabe: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Pritisnite dugme ispod da započnete kalibraciju</string>
+    <string name="btn_walk_calibration">Kalibracija hodanjem</string>
+    <string name="btn_stop_calibration">Zaustavi</string>
+    <string name="current_location_format">Koordinate: %1$s</string>
+    <string name="location_unavailable">Nije moguće odrediti vašu lokaciju, provjerite je li usluga lokacije uključena i pokušajte ponovo</string>
+    <string name="locating_in_progress">Određivanje vaše trenutne lokacije...</string>
+    <string name="walk_instructions">Hodajte naprijed prirodnim koracima držeći telefon u normalnom položaju</string>
+    <string name="gps_service_unavailable">Usluga lokacije trenutno nije dostupna na ovom uređaju</string>
+    <string name="walk_failed">Nije moguće odrediti smjer, pokušajte ponovo na otvorenom prostoru</string>
+    <string name="walk_success_with_diff">Smjer je određen. Razlika u odnosu na prethodno očitavanje: %1$d stepeni. Možete ponovo pritisnuti za potvrdu</string>
+    <string name="walk_success_first">Smjer je određen. Možete ponovo pritisnuti dugme nekoliko puta tokom hodanja kako biste potvrdili da je očitavanje stabilno</string>
+    <string name="gps_disabled_title">Usluga lokacije je isključena</string>
+    <string name="gps_disabled_message">Za korištenje ove funkcije mora biti uključena usluga lokacije</string>
+    <string name="permission_denied_title">Potrebna je dozvola za lokaciju</string>
+    <string name="permission_denied_message">Za korištenje ove funkcije potrebna je dozvola za lokaciju. Možete je uključiti u postavkama aplikacije</string>
+    <string name="open_settings">Otvori postavke</string>
+    <string name="cancel">Otkaži</string>
+    <string name="settings_menu_language">Jezik</string>
+    <string name="language_dialog_title">Odaberite jezik</string>
+    <string name="content_description_settings">Postavke</string>
+    <string name="compass_you_label">Vi</string>
+    <string name="hint_vehicle_calibration">Putujete vozom ili automobilom? Kalibracija radi dok se vozilo kreće. Vrh kompasa tada pokazuje smjer kretanja vozila.</string>
+    <string name="about_title">O aplikaciji</string>
+    <string name="about_summary">Lagan pokazivač kible koji u potpunosti radi bez interneta, za telefone bez senzora kompasa.</string>
+    <string name="about_version_format">Verzija %1$s</string>
+    <string name="about_developer_label">Programer</string>
+    <string name="about_email_label">E-pošta</string>
+    <string name="about_source_code_label">Izvorni kod</string>
+    <string name="about_report_issue_label">Prijavi problem</string>
+    <string name="about_license_label">Licenca</string>
+    <string name="about_copied">Kopirano u međuspremnik</string>
+</resources>

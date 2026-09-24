@@ -1,0 +1,36 @@
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  Material 3 DayNight theme. Dark-mode specifics live in values-night/themes.xml.
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SmartQibla" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Emerald: the app's primary brand color (buttons, title, bearing figure). -->
+        <item name="colorPrimary">#0B5D45</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#BDEBD6</item>
+        <item name="colorOnPrimaryContainer">#002116</item>
+        <!-- Gold: accents and highlights. A darker gold is used where text must stay readable. -->
+        <item name="colorSecondary">#7A5F00</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#F7E7A9</item>
+        <item name="colorOnSecondaryContainer">#241A00</item>
+        <!-- Warm ivory surfaces to sit comfortably next to the gold and emerald. -->
+        <item name="android:colorBackground">#FBF8EF</item>
+        <item name="colorOnBackground">#1C1B16</item>
+        <item name="colorSurface">#FBF8EF</item>
+        <item name="colorOnSurface">#1C1B16</item>
+        <item name="colorSurfaceVariant">#E8E2D0</item>
+        <item name="colorOnSurfaceVariant">#4A473C</item>
+        <item name="colorOutline">#7B7767</item>
+        <item name="colorOutlineVariant">#CBC6B3</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">#F6F2E7</item>
+        <item name="colorSurfaceContainer">#F1EDE0</item>
+        <item name="colorSurfaceContainerHigh">#EBE7D9</item>
+        <item name="colorSurfaceContainerHighest">#E5E1D3</item>
+    </style>
+
+    <style name="Theme.SmartQibla" parent="Base.Theme.SmartQibla" />
+</resources>

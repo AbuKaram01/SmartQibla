@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="location_default">د درج کولو په وخت کې د ځای نښې به په اتومات ډول وټاکل شي</string>
+    <string name="bearing_label">د شمال له لوري قبلې لور</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">کعبې ته واټن: %1$d کیلومتره</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">د درج کولو پیلولو لپاره لاندې ډکمه فشار ورکړئ</string>
+    <string name="btn_walk_calibration">د تګ له لارې درج کول</string>
+    <string name="btn_stop_calibration">ودروئ</string>
+    <string name="current_location_format">د ځای نښې: %1$s</string>
+    <string name="location_unavailable">ستاسو ځای معلوم نشو، مهرباني وکړئ ډاډ ترلاسه کړئ چې د ځای خدمت فعال دی او بیا هڅه وکړئ</string>
+    <string name="locating_in_progress">ستاسو اوسنی ځای معلومیږي...</string>
+    <string name="walk_instructions">مهرباني وکړئ ټلیفون په خپل عادي حالت کې ونیسئ او په عادي ګامونو مخې ته لاړ شئ</string>
+    <string name="gps_service_unavailable">د ځای خدمت اوس مهال پدې وسیله کې شتون نلري</string>
+    <string name="walk_failed">لور معلوم نشو، مهرباني وکړئ په خلاصه ځای کې بیا هڅه وکړئ</string>
+    <string name="walk_success_with_diff">لور معلوم شو. له تیر لوستلو سره توپیر: %1$d درجې. تاسو کولی شئ د تایید لپاره بیا فشار ورکړئ</string>
+    <string name="walk_success_first">لور معلوم شو. تاسو کولی شئ د تګ پرمهال ډکمه یو څو ځله نوره هم فشار ورکړئ چې ډاډ ترلاسه کړئ لوستل ثابت دي</string>
+    <string name="gps_disabled_title">د ځای خدمت غیرفعال دی</string>
+    <string name="gps_disabled_message">د دې ځانګړتیا کارولو لپاره باید د ځای خدمت فعال شي</string>
+    <string name="permission_denied_title">د ځای اجازه اړینه ده</string>
+    <string name="permission_denied_message">د دې ځانګړتیا کارولو لپاره د ځای اجازه اړینه ده. تاسو کولی شئ دا د اپلیکیشن له تنظیماتو څخه فعال کړئ</string>
+    <string name="open_settings">تنظیمات پرانیزئ</string>
+    <string name="cancel">لغوه کول</string>
+    <string name="settings_menu_language">ژبه</string>
+    <string name="language_dialog_title">ژبه وټاکئ</string>
+    <string name="content_description_settings">تنظیمات</string>
+    <string name="compass_you_label">تاسو</string>
+    <string name="hint_vehicle_calibration">په اورګاډي یا موټر کې یاست؟ کله چې وسیله حرکت کوي، درج کول بیا هم کار کوي. بیا د قطبنما پورتنۍ برخه د هغې د حرکت لوری ښیي.</string>
+    <string name="about_title">د اپ په اړه</string>
+    <string name="about_summary">د قبلې موندلو یو سپک او بشپړ آفلاین اپ، د هغو ګرځنده تلیفونونو لپاره چې د کمپاس سینسر نه لري.</string>
+    <string name="about_version_format">نسخه %1$s</string>
+    <string name="about_developer_label">پراختیاورکوونکی</string>
+    <string name="about_email_label">بریښنالیک</string>
+    <string name="about_source_code_label">سرچینه کوډ</string>
+    <string name="about_report_issue_label">ستونزه راپور کړئ</string>
+    <string name="about_license_label">جواز</string>
+    <string name="about_copied">کلیپبورډ ته کاپي شو</string>
+</resources>

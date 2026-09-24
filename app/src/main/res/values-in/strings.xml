@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="location_default">Koordinat akan ditentukan secara otomatis saat kalibrasi</string>
+    <string name="bearing_label">Arah kiblat dari Utara</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Jarak ke Ka\'bah: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Tekan tombol di bawah untuk memulai kalibrasi</string>
+    <string name="btn_walk_calibration">Kalibrasi dengan Berjalan</string>
+    <string name="btn_stop_calibration">Berhenti</string>
+    <string name="current_location_format">Koordinat: %1$s</string>
+    <string name="location_unavailable">Tidak dapat menentukan lokasi Anda. Pastikan layanan lokasi diaktifkan dan coba lagi</string>
+    <string name="locating_in_progress">Sedang menentukan lokasi Anda saat ini...</string>
+    <string name="walk_instructions">Silakan berjalan ke depan dengan langkah normal sambil memegang ponsel dalam posisi biasa</string>
+    <string name="gps_service_unavailable">Layanan lokasi saat ini tidak tersedia di perangkat ini</string>
+    <string name="walk_failed">Tidak dapat menentukan arah. Silakan coba lagi di area terbuka</string>
+    <string name="walk_success_with_diff">Arah telah ditentukan. Selisih dari pembacaan sebelumnya: %1$d derajat. Anda dapat menekan lagi untuk memastikan</string>
+    <string name="walk_success_first">Arah telah ditentukan. Anda dapat menekan tombol beberapa kali lagi sambil berjalan untuk memastikan hasilnya stabil</string>
+    <string name="gps_disabled_title">Layanan Lokasi Nonaktif</string>
+    <string name="gps_disabled_message">Layanan lokasi harus diaktifkan untuk menggunakan fitur ini</string>
+    <string name="permission_denied_title">Izin Lokasi Diperlukan</string>
+    <string name="permission_denied_message">Izin lokasi diperlukan untuk menggunakan fitur ini. Anda dapat mengaktifkannya dari pengaturan aplikasi</string>
+    <string name="open_settings">Buka Pengaturan</string>
+    <string name="cancel">Batal</string>
+    <string name="settings_menu_language">Bahasa</string>
+    <string name="language_dialog_title">Pilih Bahasa</string>
+    <string name="content_description_settings">Pengaturan</string>
+    <string name="compass_you_label">Anda</string>
+    <string name="compass_north">U</string>
+    <string name="compass_east">T</string>
+    <string name="compass_south">S</string>
+    <string name="compass_west">B</string>
+    <string name="hint_vehicle_calibration">Sedang di kereta atau mobil? Kalibrasi tetap berfungsi saat kendaraan bergerak. Bagian atas kompas kemudian menunjukkan arah perjalanannya.</string>
+    <string name="about_title">Tentang</string>
+    <string name="about_summary">Penunjuk kiblat yang ringan dan sepenuhnya offline untuk ponsel tanpa sensor kompas.</string>
+    <string name="about_version_format">Versi %1$s</string>
+    <string name="about_developer_label">Pengembang</string>
+    <string name="about_email_label">Email</string>
+    <string name="about_source_code_label">Kode sumber</string>
+    <string name="about_report_issue_label">Laporkan masalah</string>
+    <string name="about_license_label">Lisensi</string>
+    <string name="about_copied">Disalin ke papan klip</string>
+</resources>

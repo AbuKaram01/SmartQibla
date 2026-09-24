@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="location_default">कैलिब्रेशन के दौरान निर्देशांक स्वचालित रूप से निर्धारित किए जाएंगे</string>
+    <string name="bearing_label">उत्तर से क़िबला की दिशा</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">काबा की दूरी: %1$d किमी</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">कैलिब्रेशन शुरू करने के लिए नीचे दिया गया बटन दबाएँ</string>
+    <string name="btn_walk_calibration">चलकर कैलिब्रेशन</string>
+    <string name="btn_stop_calibration">रोकें</string>
+    <string name="current_location_format">निर्देशांक: %1$s</string>
+    <string name="location_unavailable">आपका स्थान निर्धारित नहीं किया जा सका, कृपया सुनिश्चित करें कि लोकेशन सेवा चालू है और फिर से प्रयास करें</string>
+    <string name="locating_in_progress">आपका वर्तमान स्थान निर्धारित किया जा रहा है...</string>
+    <string name="walk_instructions">कृपया फोन को सामान्य स्थिति में पकड़कर सामान्य कदमों से आगे चलें</string>
+    <string name="gps_service_unavailable">इस डिवाइस पर फिलहाल लोकेशन सेवा उपलब्ध नहीं है</string>
+    <string name="walk_failed">दिशा निर्धारित नहीं की जा सकी, कृपया खुले स्थान में फिर से प्रयास करें</string>
+    <string name="walk_success_with_diff">दिशा निर्धारित हो गई। पिछली रीडिंग से अंतर: %1$d डिग्री। पुष्टि के लिए आप फिर से दबा सकते हैं</string>
+    <string name="walk_success_first">दिशा निर्धारित हो गई। रीडिंग स्थिर है यह सुनिश्चित करने के लिए आप चलते समय बटन को कुछ बार और दबा सकते हैं</string>
+    <string name="gps_disabled_title">लोकेशन सेवा बंद है</string>
+    <string name="gps_disabled_message">इस सुविधा का उपयोग करने के लिए लोकेशन सेवा चालू होनी चाहिए</string>
+    <string name="permission_denied_title">लोकेशन अनुमति आवश्यक है</string>
+    <string name="permission_denied_message">इस सुविधा का उपयोग करने के लिए लोकेशन अनुमति आवश्यक है। आप इसे ऐप सेटिंग्स से चालू कर सकते हैं</string>
+    <string name="open_settings">सेटिंग्स खोलें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="settings_menu_language">भाषा</string>
+    <string name="language_dialog_title">भाषा चुनें</string>
+    <string name="content_description_settings">सेटिंग्स</string>
+    <string name="compass_you_label">आप</string>
+    <string name="compass_north">उ</string>
+    <string name="compass_east">पू</string>
+    <string name="compass_south">द</string>
+    <string name="compass_west">प</string>
+    <string name="hint_vehicle_calibration">ट्रेन या कार में हैं? वाहन के चलते समय भी कैलिब्रेशन काम करता है। तब कम्पास का ऊपरी हिस्सा वाहन के चलने की दिशा दिखाता है।</string>
+    <string name="about_title">ऐप के बारे में</string>
+    <string name="about_summary">कंपास सेंसर के बिना फ़ोन के लिए एक हल्का और पूरी तरह ऑफ़लाइन क़िबला खोजक।</string>
+    <string name="about_version_format">संस्करण %1$s</string>
+    <string name="about_developer_label">डेवलपर</string>
+    <string name="about_email_label">ईमेल</string>
+    <string name="about_source_code_label">सोर्स कोड</string>
+    <string name="about_report_issue_label">समस्या की रिपोर्ट करें</string>
+    <string name="about_license_label">लाइसेंस</string>
+    <string name="about_copied">क्लिपबोर्ड पर कॉपी किया गया</string>
+</resources>

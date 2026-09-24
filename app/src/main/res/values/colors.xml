@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- General UI. Lighter variants for dark mode live in values-night/colors.xml. -->
+    <color name="text_secondary">#5F5C50</color>
+    <color name="text_hint">#6F6B5C</color>
+    <color name="icon_tint">#4A473C</color>
+    <color name="accent_green">#0B6E4F</color>
+    <color name="status_error">#C62828</color>
+    <!-- Background of the calibration button while it acts as "Stop". White text on it passes contrast. -->
+    <color name="button_stop">#C62828</color>
+
+    <!-- Compass dial palette: emerald face, gold metalwork, ivory markings.
+         The dial is self-contained, so it looks the same in light and dark mode. -->
+    <color name="compass_gold">#C9A227</color>
+    <color name="compass_gold_light">#F1D67E</color>
+    <color name="compass_gold_dark">#8E6F12</color>
+    <color name="compass_emerald_light">#137A58</color>
+    <color name="compass_emerald">#0B5D45</color>
+    <color name="compass_emerald_deep">#06382B</color>
+    <color name="compass_ivory">#F5EFD9</color>
+    <color name="compass_kaaba">#1A1A1A</color>
+
+    <!-- Hint card: a faint emerald wash with a thin gold edge, echoing the compass dial. -->
+    <color name="hint_card_fill">#140B5D45</color>
+    <color name="hint_card_stroke">#40C9A227</color>
+</resources>

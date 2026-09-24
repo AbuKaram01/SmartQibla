@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Paramètres</string>
+    <string name="location_default">Les coordonnées seront déterminées automatiquement pendant l\'étalonnage</string>
+    <string name="bearing_label">Direction de la Qibla depuis le Nord</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Distance jusqu\'à la Kaaba : %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Appuyez sur le bouton ci-dessous pour lancer l\'étalonnage</string>
+    <string name="btn_walk_calibration">Étalonnage en marchant</string>
+    <string name="btn_stop_calibration">Arrêter</string>
+    <string name="current_location_format">Coordonnées : %1$s</string>
+    <string name="location_unavailable">Impossible de déterminer votre position. Assurez-vous que les services de localisation sont activés et réessayez</string>
+    <string name="locating_in_progress">Détermination de votre position actuelle...</string>
+    <string name="walk_instructions">Veuillez marcher vers l\'avant à pas normaux en tenant le téléphone dans sa position habituelle</string>
+    <string name="gps_service_unavailable">Le service de localisation n\'est actuellement pas disponible sur cet appareil</string>
+    <string name="walk_failed">Impossible de déterminer la direction, veuillez réessayer dans un espace ouvert</string>
+    <string name="walk_success_with_diff">Direction déterminée. Différence par rapport à la lecture précédente : %1$d degrés. Vous pouvez appuyer à nouveau pour confirmer</string>
+    <string name="walk_success_first">Direction déterminée. Vous pouvez appuyer à nouveau sur le bouton plusieurs fois en marchant pour confirmer que la lecture est stable</string>
+    <string name="gps_disabled_title">Service de Localisation Désactivé</string>
+    <string name="gps_disabled_message">Le service de localisation doit être activé pour utiliser cette fonctionnalité</string>
+    <string name="permission_denied_title">Autorisation de Localisation Requise</string>
+    <string name="permission_denied_message">L\'autorisation de localisation est requise pour utiliser cette fonctionnalité. Vous pouvez l\'activer depuis les paramètres de l\'application</string>
+    <string name="open_settings">Ouvrir les Paramètres</string>
+    <string name="cancel">Annuler</string>
+    <string name="settings_menu_language">Langue</string>
+    <string name="language_dialog_title">Choisir la Langue</string>
+    <string name="content_description_settings">Paramètres</string>
+    <string name="compass_you_label">Vous</string>
+    <string name="compass_north">N</string>
+    <string name="compass_east">E</string>
+    <string name="compass_south">S</string>
+    <string name="compass_west">O</string>
+    <string name="hint_vehicle_calibration">En train ou en voiture ? L\'étalonnage fonctionne aussi lorsque le véhicule est en mouvement. Le haut de la boussole indique alors sa direction de déplacement.</string>
+    <string name="about_title">À propos</string>
+    <string name="about_summary">Un localisateur de la Qibla léger et entièrement hors ligne, pour les téléphones sans capteur de boussole.</string>
+    <string name="about_version_format">Version %1$s</string>
+    <string name="about_developer_label">Développeur</string>
+    <string name="about_email_label">E-mail</string>
+    <string name="about_source_code_label">Code source</string>
+    <string name="about_report_issue_label">Signaler un problème</string>
+    <string name="about_license_label">Licence</string>
+    <string name="about_copied">Copié dans le presse-papiers</string>
+</resources>

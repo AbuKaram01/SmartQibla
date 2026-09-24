@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">ترتیبات</string>
+    <string name="location_default">کیلیبریشن کے دوران محل وقوع خودکار طور پر متعین کیا جائے گا</string>
+    <string name="bearing_label">شمال سے قبلے کی سمت</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">کعبہ تک فاصلہ: %1$d کلومیٹر</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">کیلیبریشن شروع کرنے کے لیے نیچے دیا گیا بٹن دبائیں</string>
+    <string name="btn_walk_calibration">چل کر کیلیبریشن</string>
+    <string name="btn_stop_calibration">روکیں</string>
+    <string name="current_location_format">احداثیات: %1$s</string>
+    <string name="location_unavailable">مقام معلوم نہیں ہو سکا، براہ کرم مقام کی سروس فعال ہونے کو یقینی بنائیں اور دوبارہ کوشش کریں</string>
+    <string name="locating_in_progress">آپ کا موجودہ مقام معلوم کیا جا رہا ہے...</string>
+    <string name="walk_instructions">براہ کرم فون کو عام حالت میں تھامتے ہوئے قدرتی انداز میں آگے چلیں</string>
+    <string name="gps_service_unavailable">اس ڈیوائس پر فی الحال مقام کی سروس دستیاب نہیں ہے</string>
+    <string name="walk_failed">سمت متعین نہیں ہو سکی، براہ کرم کھلی جگہ میں دوبارہ کوشش کریں</string>
+    <string name="walk_success_with_diff">سمت متعین ہو گئی۔ پچھلی ریڈنگ سے فرق: %1$d درجے۔ تصدیق کے لیے دوبارہ دبا سکتے ہیں</string>
+    <string name="walk_success_first">سمت متعین ہو گئی۔ نتیجے کے مستحکم ہونے کی تصدیق کے لیے چلتے ہوئے بٹن کئی بار دبا سکتے ہیں</string>
+    <string name="gps_disabled_title">مقام کی سروس غیر فعال ہے</string>
+    <string name="gps_disabled_message">اس خصوصیت کو استعمال کرنے کے لیے مقام کی سروس فعال ہونا ضروری ہے</string>
+    <string name="permission_denied_title">مقام کی اجازت درکار ہے</string>
+    <string name="permission_denied_message">اس خصوصیت کو استعمال کرنے کے لیے مقام کی اجازت درکار ہے۔ آپ اسے ایپ کی ترتیبات سے فعال کر سکتے ہیں</string>
+    <string name="open_settings">ترتیبات کھولیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="settings_menu_language">زبان</string>
+    <string name="language_dialog_title">زبان منتخب کریں</string>
+    <string name="content_description_settings">ترتیبات</string>
+    <string name="compass_you_label">آپ</string>
+    <string name="hint_vehicle_calibration">ٹرین یا گاڑی میں ہیں؟ گاڑی کے چلتے وقت بھی کیلیبریشن کام کرتی ہے۔ اس صورت میں قطب نما کا اوپری حصہ اس کے سفر کی سمت دکھاتا ہے۔</string>
+    <string name="about_title">ایپ کے بارے میں</string>
+    <string name="about_summary">قبلہ معلوم کرنے والی ایک ہلکی پھلکی اور مکمل آف لائن ایپ، ان فونز کے لیے جن میں کمپاس سینسر نہیں ہوتا۔</string>
+    <string name="about_version_format">ورژن %1$s</string>
+    <string name="about_developer_label">ڈویلپر</string>
+    <string name="about_email_label">ای میل</string>
+    <string name="about_source_code_label">سورس کوڈ</string>
+    <string name="about_report_issue_label">مسئلے کی اطلاع دیں</string>
+    <string name="about_license_label">لائسنس</string>
+    <string name="about_copied">کلپ بورڈ پر کاپی ہو گیا</string>
+</resources>

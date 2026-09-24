@@ -1,0 +1,23 @@
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <group
+        android:scaleX="0.75"
+        android:scaleY="0.75"
+        android:pivotX="64"
+        android:pivotY="60.5">
+        <path
+            android:pathData="M52,19L76,19A3,3 0,0 1,79 22L79,42A3,3 0,0 1,76 45L52,45A3,3 0,0 1,49 42L49,22A3,3 0,0 1,52 19z"
+            android:fillColor="#2E2E2E"/>
+        <path
+            android:pathData="M49,27h30v4.5h-30z"
+            android:fillColor="#C9A227"/>
+        <path
+            android:pathData="M64,54l-27,48l54,0z"
+            android:fillColor="#4CAF50"/>
+    </group>
+</vector>

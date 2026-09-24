@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Settings</string>
+    <string name="location_default">Coordinates will be determined automatically during calibration</string>
+    <string name="bearing_label">Qibla direction from North</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Distance to the Kaaba: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Press the button below to start calibration</string>
+    <string name="btn_walk_calibration">Walking Calibration</string>
+    <string name="btn_stop_calibration">Stop</string>
+    <string name="current_location_format">Coordinates: %1$s</string>
+    <string name="location_unavailable">Unable to determine your location. Please make sure location services are enabled and try again</string>
+    <string name="locating_in_progress">Determining your current location...</string>
+    <string name="walk_instructions">Please walk forward with natural steps while holding the phone in its normal position</string>
+    <string name="gps_service_unavailable">Location service is currently unavailable on this device</string>
+    <string name="walk_failed">Unable to determine direction. Please try again in an open area</string>
+    <string name="walk_success_with_diff">Direction determined. Difference from previous reading: %1$d degrees. You may press again to confirm</string>
+    <string name="walk_success_first">Direction determined. You may press the button again while walking to confirm the reading is stable</string>
+    <string name="gps_disabled_title">Location Service Disabled</string>
+    <string name="gps_disabled_message">Location service must be enabled to use this feature</string>
+    <string name="permission_denied_title">Location Permission Required</string>
+    <string name="permission_denied_message">Location permission is required to use this feature. You can enable it from the app settings</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="cancel">Cancel</string>
+    <string name="settings_menu_language">Language</string>
+    <string name="language_dialog_title">Choose Language</string>
+    <string name="content_description_settings">Settings</string>
+    <string name="compass_you_label">You</string>
+    <string name="compass_north" tools:ignore="MissingTranslation">N</string>
+    <string name="compass_east" tools:ignore="MissingTranslation">E</string>
+    <string name="compass_south" tools:ignore="MissingTranslation">S</string>
+    <string name="compass_west" tools:ignore="MissingTranslation">W</string>
+    <string name="hint_vehicle_calibration">On a train or in a car? Calibration works while the vehicle is moving. The top of the compass then shows its direction of travel.</string>
+    <!-- About screen -->
+    <string name="about_title">About</string>
+    <string name="about_summary">A lightweight, fully offline Qibla finder for phones without a compass sensor.</string>
+    <string name="about_version_format">Version %1$s</string>
+    <string name="about_developer_label">Developer</string>
+    <string name="about_email_label">Email</string>
+    <string name="about_source_code_label">Source code</string>
+    <string name="about_report_issue_label">Report an issue</string>
+    <string name="about_license_label">License</string>
+    <string name="about_copied">Copied to clipboard</string>
+</resources>

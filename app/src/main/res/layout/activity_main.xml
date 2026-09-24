@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<!--
+  Main screen. Layout strategy:
+    * a fixed header row (title + settings button) at the top,
+    * the calibration button pinned to the bottom,
+    * everything in between inside a ScrollView, so the screen stays usable
+      on short displays, in landscape on large screens (Android ignores the
+      portrait lock there), and with large accessibility font sizes.
+  The root view's padding is extended at runtime with the system-bar insets
+  (see extendPaddingBySystemBars in ui/SystemBarInsets.kt).
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".ui.MainActivity">
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/content_description_settings"
+        android:padding="12dp"
+        android:src="@drawable/ic_more_vert"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Centered between the screen edges; the 48dp margins keep it clear of the settings button. -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:layout_marginEnd="48dp"
+        android:accessibilityHeading="true"
+        android:gravity="center"
+        android:text="@string/app_name"
+        android:textColor="?attr/colorPrimary"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/btnSettings"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/btnSettings" />
+
+    <ScrollView
+        android:id="@+id/scrollContent"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toTopOf="@id/btnWalkCalibration"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvLocationName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/location_default"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <!-- Decorative: the numbers below carry the same information for screen readers. -->
+            <io.github.abukaram01.smartqibla.ui.compass.CompassView
+                android:id="@+id/compassView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/tvBearingValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/bearing_placeholder"
+                android:textColor="?attr/colorPrimary"
+                android:textSize="34sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvBearingLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center"
+                android:text="@string/bearing_label"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvDistance"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/distance_placeholder"
+                android:textSize="14sp" />
+
+            <!-- Live region: screen readers announce each new calibration message. -->
+            <TextView
+                android:id="@+id/tvCalibrationStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:accessibilityLiveRegion="polite"
+                android:gravity="center"
+                android:text="@string/calibration_status_default"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+
+            <!-- Soft tonal card telling users that a moving vehicle works as well as walking.
+                 wrap_content + maxWidth keeps it compact and centered on tablets. -->
+            <TextView
+                android:id="@+id/tvVehicleHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/bg_hint_card"
+                android:drawablePadding="12dp"
+                android:drawableStart="@drawable/ic_hint_transit"
+                android:gravity="center_vertical|start"
+                android:lineSpacingMultiplier="1.15"
+                android:maxWidth="320dp"
+                android:paddingHorizontal="14dp"
+                android:paddingVertical="12dp"
+                android:text="@string/hint_vehicle_calibration"
+                android:textAlignment="viewStart"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Capped at 320dp (Material guidance) so it does not stretch across tablets.
+         A fixed deep-emerald fill (identical in light and dark mode), a thin gold edge and a khatam star give it the Islamic look;
+         CalibrationButton swaps these for a red fill and a stop square while a calibration runs. -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnWalkCalibration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:text="@string/btn_walk_calibration"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/compass_emerald"
+        app:cornerRadius="16dp"
+        app:icon="@drawable/ic_khatam"
+        app:iconGravity="textStart"
+        app:iconPadding="10dp"
+        app:iconSize="22dp"
+        app:iconTint="@color/compass_gold_light"
+        app:strokeColor="@color/compass_gold"
+        app:strokeWidth="1.5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_max="320dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 AbuKaram01 <abukaram01@proton.me> -->
+<!-- SPDX-License-Identifier: MIT -->
+<resources>
+    <string name="app_name">SmartQibla</string>
+    <string name="settings_title">Parametrlər</string>
+    <string name="location_default">Kalibrasiya zamanı koordinatlar avtomatik olaraq müəyyən ediləcək</string>
+    <string name="bearing_label">Şimaldan qiblə istiqaməti</string>
+    <string name="bearing_format">%1$d°</string>
+    <string name="bearing_placeholder">--°</string>
+    <string name="distance_format">Kəbəyə qədər məsafə: %1$d km</string>
+    <string name="distance_placeholder">--</string>
+    <string name="calibration_status_default">Kalibrasiyaya başlamaq üçün aşağıdakı düyməni basın</string>
+    <string name="btn_walk_calibration">Piyada Kalibrasiya</string>
+    <string name="btn_stop_calibration">Dayandır</string>
+    <string name="current_location_format">Koordinatlar: %1$s</string>
+    <string name="location_unavailable">Məkanınız müəyyən edilə bilmədi, xahiş edirik məkan xidmətinin aktiv olduğuna əmin olub yenidən cəhd edin</string>
+    <string name="locating_in_progress">Hazırkı məkanınız müəyyən edilir...</string>
+    <string name="walk_instructions">Xahiş edirik telefonu adi vəziyyətdə tutaraq təbii addımlarla irəli yeriyin</string>
+    <string name="gps_service_unavailable">Məkan xidməti hazırda bu cihazda əlçatan deyil</string>
+    <string name="walk_failed">İstiqamət müəyyən edilə bilmədi, xahiş edirik açıq ərazidə yenidən cəhd edin</string>
+    <string name="walk_success_with_diff">İstiqamət müəyyən edildi. Əvvəlki oxunuşla fərq: %1$d dərəcə. Təsdiqləmək üçün yenidən basa bilərsiniz</string>
+    <string name="walk_success_first">İstiqamət müəyyən edildi. Oxunuşun sabit olduğunu təsdiqləmək üçün yeriyərkən düyməni bir neçə dəfə daha basa bilərsiniz</string>
+    <string name="gps_disabled_title">Məkan Xidməti Deaktivdir</string>
+    <string name="gps_disabled_message">Bu funksiyadan istifadə etmək üçün məkan xidməti aktiv edilməlidir</string>
+    <string name="permission_denied_title">Məkan İcazəsi Tələb Olunur</string>
+    <string name="permission_denied_message">Bu funksiyadan istifadə etmək üçün məkan icazəsi tələb olunur. Onu tətbiq parametrlərindən aktiv edə bilərsiniz</string>
+    <string name="open_settings">Parametrləri Aç</string>
+    <string name="cancel">Ləğv et</string>
+    <string name="settings_menu_language">Dil</string>
+    <string name="language_dialog_title">Dil Seçin</string>
+    <string name="content_description_settings">Parametrlər</string>
+    <string name="compass_you_label">Siz</string>
+    <string name="hint_vehicle_calibration">Qatarda və ya avtomobildəsiniz? Kalibrasiya nəqliyyat vasitəsi hərəkət edərkən də işləyir. Bu zaman kompasın yuxarısı onun hərəkət istiqamətini göstərir.</string>
+    <string name="about_title">Haqqında</string>
+    <string name="about_summary">Kompas sensoru olmayan telefonlar üçün yüngül və tam oflayn qiblə tapıcı.</string>
+    <string name="about_version_format">Versiya %1$s</string>
+    <string name="about_developer_label">Tərtibatçı</string>
+    <string name="about_email_label">E-poçt</string>
+    <string name="about_source_code_label">Mənbə kodu</string>
+    <string name="about_report_issue_label">Problem barədə bildirin</string>
+    <string name="about_license_label">Lisenziya</string>
+    <string name="about_copied">Mübadilə buferinə kopyalandı</string>
+</resources>
