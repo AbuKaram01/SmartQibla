@@ -84,7 +84,11 @@ class MainActivity : AppCompatActivity() {
     /** Turns what the calibrator reports into what the screen shows. */
     private val calibrationListener = object : WalkingCalibrator.Listener {
 
-        override fun onRunningChanged(running: Boolean) = calibrationButton.render(running)
+        override fun onRunningChanged(running: Boolean) {
+            calibrationButton.render(running)
+            // A screen that times out mid-walk would pause the app and cut the GPS.
+            compassView.keepScreenOn = running
+        }
 
         override fun onPositionFound(position: GeoPoint) = applyPosition(position)
 

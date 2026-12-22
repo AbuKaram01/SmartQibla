@@ -37,10 +37,18 @@ android {
         // edge-to-edge window handling used by the app all build on this floor.
         minSdk = 29
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    // AGP adds an encrypted "dependency metadata" block to every APK and bundle that
+    // only Google can read. Nothing in this app needs it, and F-Droid rejects APKs
+    // that contain it, so leave it out.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     signingConfigs {
@@ -61,9 +69,11 @@ android {
                 signingConfig = signingConfigs.getByName("release")
             }
 
-            // Code shrinking is currently disabled; see src/main/keepRules/rules.keep.
+            // R8: removes unused code and resources and shortens names. Nearly all of what
+            // it removes comes from the libraries (Material, AppCompat, ...). If a release
+            // build ever misbehaves, add a keep rule to src/main/keepRules/rules.keep.
             optimization {
-                enable = false
+                enable = true
             }
         }
     }

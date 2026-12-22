@@ -28,8 +28,7 @@ class WalkingCalibratorTest {
         timeouts = timeouts,
         listener = listener,
         firstFixTimeoutMs = 60_000L,
-        headingTimeoutMs = 30_000L,
-        settleMs = 4_000L
+        headingTimeoutMs = 30_000L
     )
 
     // ---- Starting -------------------------------------------------------
@@ -109,12 +108,15 @@ class WalkingCalibratorTest {
     }
 
     @Test
-    fun theFirstCourse_givesTheReadingsTimeToSettle() {
+    fun oneReading_doesNotCutTheGpsShort() {
         calibrator.start()
 
         source.deliver(GpsFix(cairo, 90f))
 
-        assertEquals(4_000L, timeouts.pendingDelay)
+        assertTrue(calibrator.isRunning)
+        assertTrue("GPS must stay on until the direction is known", source.active)
+        assertEquals("a full walking window, not a few seconds", 30_000L, timeouts.pendingDelay)
+        assertTrue(listener.headings.isEmpty())
     }
 
     @Test

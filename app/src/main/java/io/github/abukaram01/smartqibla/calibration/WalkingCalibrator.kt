@@ -22,11 +22,12 @@ import io.github.abukaram01.smartqibla.domain.HeadingEstimator
  *    GPS updates, and waits up to [firstFixTimeoutMs] for the first live fix.
  * 2. The first live fix means the position is known; the remaining wait
  *    ([headingTimeoutMs]) is only about walking.
- * 3. The first usable course gives the readings [settleMs] to agree. As soon
- *    as they do, [Listener.onCalibrated] reports the heading.
- * 4. If they never agree, the timeout still reports the best estimate rather
- *    than discarding the user's walk. Only when no course ever arrived does
- *    the calibration fail.
+ * 3. The first usable course starts a fresh [headingTimeoutMs] window. GPS
+ *    stays on until enough readings agree, and [Listener.onCalibrated] then
+ *    reports the heading at once.
+ * 4. Only if they still disagree when the window ends is the best estimate
+ *    used, rather than discarding the user's walk. The calibration fails only
+ *    when no course ever arrived.
  *
  * Quality control of the readings is [HeadingEstimator]'s job and must never
  * block a calibration, so this class accepts any fix that carries a course.
@@ -40,7 +41,6 @@ class WalkingCalibrator(
     private val listener: Listener,
     private val firstFixTimeoutMs: Long = FIRST_FIX_TIMEOUT_MS,
     private val headingTimeoutMs: Long = HEADING_TIMEOUT_MS,
-    private val settleMs: Long = SETTLE_MS,
     private val newEstimator: () -> HeadingEstimator = { HeadingEstimator() }
 ) {
 
@@ -93,13 +93,6 @@ class WalkingCalibrator(
 
         /** How long the user gets to walk once a fix is available. */
         const val HEADING_TIMEOUT_MS = 30_000L
-
-        /**
-         * After the first usable GPS course arrives, how long to keep
-         * collecting readings in the hope that they settle. When this runs
-         * out, the best available estimate is used instead of giving up.
-         */
-        const val SETTLE_MS = 4_000L
     }
 
     /** True from [start] until the calibration succeeds, fails or is stopped. */
@@ -155,9 +148,9 @@ class WalkingCalibrator(
         val heading = estimator.addSample(course.toDouble())
         when {
             heading != null -> finish(heading)
-            // A course is available. Give the readings a few seconds to settle;
-            // if they do not, the timeout accepts the best estimate rather than failing.
-            isFirstReading -> timeouts.schedule(settleMs, ::onTimeout)
+            // The user is walking: restart the window so there is ample time for
+            // the readings to agree. GPS stays on until they do.
+            isFirstReading -> timeouts.schedule(headingTimeoutMs, ::onTimeout)
         }
     }
 
