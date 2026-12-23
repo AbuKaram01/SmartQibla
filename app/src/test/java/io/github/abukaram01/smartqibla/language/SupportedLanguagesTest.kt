@@ -48,7 +48,7 @@ class SupportedLanguagesTest {
         // The default resource set (res/values) is English.
         assertEquals("English", SupportedLanguages.displayNameForTag("ja"))
         assertEquals("English", SupportedLanguages.displayNameForTag(null))
-        assertEquals("العربية الفصحى", SupportedLanguages.displayNameForTag("ar-SA"))
+        assertEquals("عربي", SupportedLanguages.displayNameForTag("ar-SA"))
     }
 
     @Test
@@ -56,6 +56,29 @@ class SupportedLanguagesTest {
         assertTrue(SupportedLanguages.isRtl("ar"))
         assertTrue(SupportedLanguages.isRtl("fa"))
         assertTrue(!SupportedLanguages.isRtl("en"))
+    }
+
+    @Test
+    fun rightToLeftLanguagesComeFirstInThePicker() {
+        val flags = SupportedLanguages.codes.map { SupportedLanguages.isRtl(it) }
+        val rtlCount = flags.count { it }
+        assertTrue("there must be right-to-left languages", rtlCount > 0)
+        assertEquals(
+            "right-to-left languages must fill the top of the list, with none after them",
+            List(rtlCount) { true } + List(flags.size - rtlCount) { false },
+            flags
+        )
+    }
+
+    @Test
+    fun namesStayAlignedWithTheirCodes() {
+        val byCode = SupportedLanguages.codes.zip(SupportedLanguages.names).toMap()
+        assertEquals("عربي", byCode["ar"])
+        assertEquals("فارسی", byCode["fa"])
+        assertEquals("اردو", byCode["ur"])
+        assertEquals("پښتو", byCode["ps"])
+        assertEquals("English", byCode["en"])
+        assertEquals("中文", byCode["zh"])
     }
 
     @Test

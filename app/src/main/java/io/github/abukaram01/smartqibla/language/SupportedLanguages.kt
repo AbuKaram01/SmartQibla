@@ -15,31 +15,37 @@ import java.util.Locale
  */
 object SupportedLanguages {
 
-    /** Native display name of every supported language, in picker order. */
+    /**
+     * Native display name of every supported language, in picker order: the
+     * right-to-left languages come first, then all the others.
+     */
     val names = arrayOf(
-        "English", "العربية الفصحى", "فارسی", "اردو", "Bahasa Indonesia", "Bahasa Melayu",
-        "Türkçe", "বাংলা", "Hausa", "Kiswahili", "پښتو", "Soomaali",
-        "Bosanski", "Shqip", "Azərbaycan", "Қазақша", "Oʻzbekcha",
+        "عربي", "فارسی", "اردو", "پښتو",
+        "English", "Bahasa Indonesia", "Bahasa Melayu", "Türkçe", "বাংলা", "Hausa",
+        "Kiswahili", "Soomaali", "Bosanski", "Shqip", "Azərbaycan", "Қазақша", "Oʻzbekcha",
         "Español", "Français", "Deutsch", "Português", "Русский", "हिन्दी", "中文"
     )
 
     /** Language code matching each entry of [names]. */
     val codes = arrayOf(
-        "en", "ar", "fa", "ur", "id", "ms",
-        "tr", "bn", "ha", "sw", "ps", "so",
-        "bs", "sq", "az", "kk", "uz",
+        "ar", "fa", "ur", "ps",
+        "en", "id", "ms", "tr", "bn", "ha",
+        "sw", "so", "bs", "sq", "az", "kk", "uz",
         "es", "fr", "de", "pt", "ru", "hi", "zh"
     )
 
-    /** Languages written right-to-left; the picker mirrors their rows accordingly. */
+    /** Languages written right-to-left. The picker lists them before all the others. */
     private val rtlCodes = setOf("ar", "fa", "ur", "ps")
 
     /**
-     * Index of the language the UI falls back to when the device language is
+     * Code of the language the UI falls back to when the device language is
      * not supported. The default resource set (`res/values`) is English, so
      * that is what the user actually sees in that situation.
      */
-    private const val DEFAULT_INDEX = 0
+    private const val DEFAULT_CODE = "en"
+
+    /** Index of [DEFAULT_CODE] in [codes]; it is not first, so it must be looked up. */
+    private val defaultIndex = codes.indexOf(DEFAULT_CODE)
 
     /** Whether the language with the given [code] is written right-to-left. */
     fun isRtl(code: String): Boolean = code in rtlCodes
@@ -80,7 +86,7 @@ object SupportedLanguages {
      * matching entry, or the fallback language for unsupported tags.
      */
     fun effectiveIndexForTag(tag: String?): Int =
-        indexForTag(tag).let { if (it >= 0) it else DEFAULT_INDEX }
+        indexForTag(tag).let { if (it >= 0) it else defaultIndex }
 
     /** Native display name of the language the UI is displayed in for [tag]. */
     fun displayNameForTag(tag: String?): String = names[effectiveIndexForTag(tag)]

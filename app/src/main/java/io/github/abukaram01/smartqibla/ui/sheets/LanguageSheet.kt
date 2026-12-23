@@ -49,15 +49,19 @@ class LanguageSheet(
         isCurrent: Boolean
     ): View {
         val row = activity.layoutInflater.inflate(R.layout.item_language_row, container, false)
-        row.layoutDirection = if (SupportedLanguages.isRtl(code)) {
-            View.LAYOUT_DIRECTION_RTL
-        } else {
-            View.LAYOUT_DIRECTION_LTR
-        }
+        // Every row is laid out left-to-right, whatever language the app is currently
+        // shown in, so all the names start at the same left edge and the check mark
+        // sits at the right edge. Each name still reads in its own direction.
+        row.layoutDirection = View.LAYOUT_DIRECTION_LTR
         row.findViewById<TextView>(R.id.tvLanguageName).apply {
             text = name
             // Lets text rendering and screen readers treat each name in its own language.
             textLocale = Locale.forLanguageTag(code)
+            textDirection = if (SupportedLanguages.isRtl(code)) {
+                View.TEXT_DIRECTION_RTL
+            } else {
+                View.TEXT_DIRECTION_LTR
+            }
         }
         row.findViewById<View>(R.id.ivChecked).visibility = if (isCurrent) View.VISIBLE else View.GONE
         // Exposes the current choice to screen readers, which cannot see the check icon.
