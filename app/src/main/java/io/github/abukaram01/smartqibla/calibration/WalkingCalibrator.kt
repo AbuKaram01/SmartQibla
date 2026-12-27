@@ -18,10 +18,11 @@ import io.github.abukaram01.smartqibla.domain.HeadingEstimator
  *
  * ## Timeline
  *
- * 1. [start] shows a cached position at once if there is a fresh one, begins
- *    GPS updates, and waits up to [firstFixTimeoutMs] for the first live fix.
- * 2. The first live fix means the position is known; the remaining wait
- *    ([headingTimeoutMs]) is only about walking.
+ * 1. [start] begins GPS updates and waits up to [firstFixTimeoutMs] for the
+ *    first live fix. No cached or last-known position is ever used.
+ * 2. Every fresh live fix updates the position. The first one means the
+ *    position is known; the remaining wait ([headingTimeoutMs]) is only
+ *    about walking. Fixes older than [maxFixAgeMs] are ignored entirely.
  * 3. The first usable course starts a fresh [headingTimeoutMs] window. GPS
  *    stays on until enough readings agree, and [Listener.onCalibrated] then
  *    reports the heading at once.
@@ -41,6 +42,7 @@ class WalkingCalibrator(
     private val listener: Listener,
     private val firstFixTimeoutMs: Long = FIRST_FIX_TIMEOUT_MS,
     private val headingTimeoutMs: Long = HEADING_TIMEOUT_MS,
+    private val maxFixAgeMs: Long = MAX_FIX_AGE_MS,
     private val newEstimator: () -> HeadingEstimator = { HeadingEstimator() }
 ) {
 
@@ -58,7 +60,7 @@ class WalkingCalibrator(
         /** GPS updates could not be started at all. */
         GPS_UNAVAILABLE,
 
-        /** No live fix ever arrived - a weak signal (indoors, cold start), not the user's fault. */
+        /** No fresh live fix ever arrived - a weak signal (indoors, cold start), not the user's fault. */
         NO_POSITION,
 
         /** Fixes arrived but none carried a usable course: the user did not walk, or GPS is too noisy. */
@@ -71,7 +73,7 @@ class WalkingCalibrator(
         /** [isRunning] changed. Called whenever a calibration starts or ends, for any reason. */
         fun onRunningChanged(running: Boolean)
 
-        /** The user's position is now known (from the cache or from a live fix). */
+        /** The user's position, from a fresh live fix. Called for every such fix. */
         fun onPositionFound(position: GeoPoint)
 
         /** The calibration moved on to [phase]. */
@@ -93,6 +95,12 @@ class WalkingCalibrator(
 
         /** How long the user gets to walk once a fix is available. */
         const val HEADING_TIMEOUT_MS = 30_000L
+
+        /**
+         * A fix older than this is not the user's current position. Live fixes
+         * normally arrive within a second; the margin only tolerates delivery lag.
+         */
+        const val MAX_FIX_AGE_MS = 15_000L
     }
 
     /** True from [start] until the calibration succeeds, fails or is stopped. */
@@ -109,16 +117,8 @@ class WalkingCalibrator(
         liveFixReceived = false
         estimator = newEstimator()
         setRunning(true)
-
-        // A recent cached fix lets the screen show the Qibla bearing at once
-        // and lets the user start walking while the GPS warms up.
-        val cachedPosition = source.bestRecentFix()?.position
-        if (cachedPosition != null) {
-            listener.onPositionFound(cachedPosition)
-            listener.onPhaseChanged(Phase.WALKING)
-        } else {
-            listener.onPhaseChanged(Phase.LOCATING)
-        }
+        // Only live fixes count: a cached position could be minutes old.
+        listener.onPhaseChanged(Phase.LOCATING)
 
         val started = source.startUpdates(onFix = ::onFix, onGpsDisabled = ::onGpsDisabled)
         if (!started) {
@@ -134,10 +134,12 @@ class WalkingCalibrator(
 
     private fun onFix(fix: GpsFix) {
         if (!isRunning) return
+        // An old fix must never stand in for the current position.
+        if (fix.ageMs > maxFixAgeMs) return
 
+        listener.onPositionFound(fix.position)
         if (!liveFixReceived) {
             liveFixReceived = true
-            listener.onPositionFound(fix.position)
             listener.onPhaseChanged(Phase.WALKING)
             // The position is known, so the remaining wait is only about walking.
             timeouts.schedule(headingTimeoutMs, ::onTimeout)

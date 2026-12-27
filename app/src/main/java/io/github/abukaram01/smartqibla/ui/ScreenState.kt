@@ -16,7 +16,7 @@ import io.github.abukaram01.smartqibla.domain.GeoPoint
  */
 internal class ScreenState {
 
-    /** The user's last known position, or null before the first fix. */
+    /** Position from the latest live GPS fix of the current or last calibration, or null. */
     var position: GeoPoint? = null
 
     /** Direction of the last successful walk, used to show how far a repeat reading differs. */

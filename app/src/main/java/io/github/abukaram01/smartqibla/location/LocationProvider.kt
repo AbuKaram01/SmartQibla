@@ -24,13 +24,13 @@ import io.github.abukaram01.smartqibla.domain.GpsFix
  *
  * The app deliberately uses the GPS provider only: the walking calibration
  * derives the user's heading from the GPS course-over-ground, which network
- * (cell / Wi-Fi) fixes never provide.
+ * (cell / Wi-Fi) fixes never provide. It also never reads a cached or
+ * last-known location, so the position always comes from a fresh fix.
  */
 class LocationProvider(private val locationManager: LocationManager) : GpsFixSource {
 
     private companion object {
-        /** A cached fix older than this is considered stale and is not reused. */
-        const val MAX_CACHED_LOCATION_AGE_NS = 10L * 60L * 1_000_000_000L
+        const val NANOS_PER_MS = 1_000_000L
 
         /**
          * Minimum speed for the GPS course-over-ground to mean anything: below
@@ -55,12 +55,6 @@ class LocationProvider(private val locationManager: LocationManager) : GpsFixSou
         } catch (_: IllegalArgumentException) {
             false
         }
-
-    /**
-     * The most accurate cached fix that is still fresh, taken across every
-     * enabled provider, or null if there is none (or its coordinates are corrupt).
-     */
-    override fun bestRecentFix(): GpsFix? = bestRecentLocation()?.toGpsFix()
 
     /**
      * Starts continuous GPS updates for the walking calibration. Fixes with
@@ -115,48 +109,21 @@ class LocationProvider(private val locationManager: LocationManager) : GpsFixSou
         activeListener = null
     }
 
-    /**
-     * Freshness is judged first and accuracy second: an old but very
-     * accurate fix must never shadow a recent, slightly coarser one.
-     */
-    private fun bestRecentLocation(): Location? {
-        var best: Location? = null
-        for (provider in locationManager.getProviders(true)) {
-            val candidate = lastKnownLocation(provider) ?: continue
-            if (!isFresh(candidate)) continue
-            if (best == null || accuracyOf(candidate) < accuracyOf(best)) best = candidate
-        }
-        return best
-    }
-
-    @SuppressLint("MissingPermission")
-    private fun lastKnownLocation(provider: String): Location? =
-        try {
-            locationManager.getLastKnownLocation(provider)
-        } catch (_: SecurityException) {
-            null
-        } catch (_: IllegalArgumentException) {
-            null
-        }
-
-    /**
-     * Age is measured on the monotonic elapsed-realtime clock rather than the
-     * wall clock, so a user changing the device time (or a fix stamped in the
-     * future) cannot make an ancient fix look fresh.
-     */
-    private fun isFresh(location: Location): Boolean {
-        val ageNs = SystemClock.elapsedRealtimeNanos() - location.elapsedRealtimeNanos
-        return ageNs in 0..MAX_CACHED_LOCATION_AGE_NS
-    }
-
-    /** Accuracy radius in meters; fixes that report none sort last. */
-    private fun accuracyOf(location: Location): Float =
-        if (location.hasAccuracy()) location.accuracy else Float.MAX_VALUE
-
     /** Reduces a platform [Location] to a [GpsFix], or null if its coordinates are corrupt. */
     private fun Location.toGpsFix(): GpsFix? {
         val position = GeoPoint.orNull(latitude, longitude) ?: return null
-        return GpsFix(position, walkingCourse())
+        return GpsFix(position, walkingCourse(), ageMs())
+    }
+
+    /**
+     * Milliseconds since the platform produced this fix. Measured on the
+     * monotonic elapsed-realtime clock, so changing the device time cannot
+     * disguise an old fix. 0 when the fix has no timestamp.
+     */
+    private fun Location.ageMs(): Long {
+        if (elapsedRealtimeNanos <= 0L) return 0L
+        val ageNs = SystemClock.elapsedRealtimeNanos() - elapsedRealtimeNanos
+        return (ageNs / NANOS_PER_MS).coerceAtLeast(0L)
     }
 
     /**

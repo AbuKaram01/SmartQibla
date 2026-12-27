@@ -10,11 +10,10 @@ import io.github.abukaram01.smartqibla.domain.GpsFix
  *
  * The calibration logic depends on this small interface rather than on the
  * Android location APIs, so it can be tested on the JVM with a fake source.
+ * Live fixes are the only thing it offers: a cached or last-known location
+ * is never available, so it can never be mistaken for the current one.
  */
 interface GpsFixSource {
-
-    /** The most accurate cached fix that is still fresh, or null if there is none. */
-    fun bestRecentFix(): GpsFix?
 
     /**
      * Starts continuous GPS updates, replacing any request that is running.

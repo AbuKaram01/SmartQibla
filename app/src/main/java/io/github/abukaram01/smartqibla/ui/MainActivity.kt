@@ -288,6 +288,8 @@ class MainActivity : AppCompatActivity() {
             locationDialogs.showGpsDisabled()
             return
         }
+        // Start blank: nothing from an earlier calibration may pass for the current position.
+        clearPosition()
         walkingCalibrator.start()
     }
 
@@ -303,9 +305,18 @@ class MainActivity : AppCompatActivity() {
         if (wasRunning) setStatus(CalibrationStatus.DEFAULT)
     }
 
+    /** Forgets the position and the needle. They come back only from a live GPS fix. */
+    private fun clearPosition() {
+        state.position = null
+        state.compassBearing = null
+        state.compassRelative = false
+        renderLocation()
+        renderCompass()
+    }
+
     /**
-     * Adopts [position] as the user's position and shows the Qibla bearing on
-     * the dial in the north-up (absolute) frame.
+     * Adopts [position], from a live GPS fix, as the user's position and shows
+     * the Qibla bearing on the dial in the north-up (absolute) frame.
      */
     private fun applyPosition(position: GeoPoint) {
         state.position = position

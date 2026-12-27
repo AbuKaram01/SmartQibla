@@ -34,22 +34,11 @@ class WalkingCalibratorTest {
     // ---- Starting -------------------------------------------------------
 
     @Test
-    fun start_withACachedFix_showsItAtOnceAndAsksTheUserToWalk() {
-        source.cached = GpsFix(cairo, courseDegrees = null)
-
+    fun start_showsNoPositionUntilTheFirstLiveFix() {
         calibrator.start()
 
         assertTrue(calibrator.isRunning)
         assertEquals(listOf(true), listener.runningChanges)
-        assertEquals(listOf(cairo), listener.positions)
-        assertEquals(listOf(Phase.WALKING), listener.phases)
-        assertEquals(60_000L, timeouts.pendingDelay)
-    }
-
-    @Test
-    fun start_withoutACachedFix_waitsForTheFirstFix() {
-        calibrator.start()
-
         assertTrue(listener.positions.isEmpty())
         assertEquals(listOf(Phase.LOCATING), listener.phases)
         assertEquals(60_000L, timeouts.pendingDelay)
@@ -81,13 +70,36 @@ class WalkingCalibratorTest {
     }
 
     @Test
-    fun laterFixes_doNotRepeatThePositionAnnouncement() {
+    fun everyFreshFix_updatesThePosition() {
+        val later = GeoPoint(30.0450, 31.2360)
         calibrator.start()
 
         source.deliver(GpsFix(cairo, courseDegrees = null))
-        source.deliver(GpsFix(cairo, courseDegrees = null))
+        source.deliver(GpsFix(later, courseDegrees = null))
 
-        assertEquals(1, listener.positions.size)
+        assertEquals(listOf(cairo, later), listener.positions)
+        assertEquals("the walking phase is announced once", listOf(Phase.LOCATING, Phase.WALKING), listener.phases)
+    }
+
+    @Test
+    fun aStaleFix_isIgnoredCompletely() {
+        calibrator.start()
+
+        source.deliver(GpsFix(cairo, 90f, ageMs = 60_000L))
+
+        assertTrue(listener.positions.isEmpty())
+        assertEquals(listOf(Phase.LOCATING), listener.phases)
+        assertEquals(60_000L, timeouts.pendingDelay)
+        assertTrue(listener.headings.isEmpty())
+    }
+
+    @Test
+    fun aFixJustInsideTheAgeLimit_isAccepted() {
+        calibrator.start()
+
+        source.deliver(GpsFix(cairo, courseDegrees = null, ageMs = WalkingCalibrator.MAX_FIX_AGE_MS))
+
+        assertEquals(listOf(cairo), listener.positions)
     }
 
     @Test
@@ -167,13 +179,14 @@ class WalkingCalibratorTest {
     }
 
     @Test
-    fun aCachedFixDoesNotCountAsALiveFix() {
-        source.cached = GpsFix(cairo, courseDegrees = null)
+    fun staleFixesOnly_endWithoutAPosition() {
         calibrator.start()
+        source.deliver(GpsFix(cairo, 90f, ageMs = 60_000L))
 
         timeouts.fire()
 
         assertEquals(listOf(Failure.NO_POSITION), listener.failures)
+        assertTrue(listener.positions.isEmpty())
     }
 
     // ---- Stopping -------------------------------------------------------
@@ -232,14 +245,11 @@ class WalkingCalibratorTest {
     // ---- Test doubles ---------------------------------------------------
 
     private class FakeSource : GpsFixSource {
-        var cached: GpsFix? = null
         var canStart = true
         var active = false
         var stopCount = 0
         private var onFix: ((GpsFix) -> Unit)? = null
         private var onGpsDisabled: (() -> Unit)? = null
-
-        override fun bestRecentFix(): GpsFix? = cached
 
         override fun startUpdates(onFix: (GpsFix) -> Unit, onGpsDisabled: () -> Unit): Boolean {
             if (!canStart) return false
